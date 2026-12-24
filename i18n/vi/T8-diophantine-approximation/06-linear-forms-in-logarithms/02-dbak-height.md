@@ -77,7 +77,7 @@ $$ h(\alpha) = \frac1d\log M(P) . $$ {#eq:dbak-height-mahler}
 ::: proof
 Cho $\alpha_1, \dots, \alpha_d$ là các liên hợp của $\alpha$, cho $a$ là hệ số cao nhất của $P$, và cho $L$ là trường phân rã của $P$, với $r = [L : \mathbb{Q}]$. Ta tính $h(\alpha_1) + \dots + h(\alpha_d)$ trong $L$.
 
-*Các chỗ hữu hạn.* Cho $v$ là một chỗ hữu hạn của $L$, nằm trên số nguyên tố $p$. Các hệ số của $P$ là số nguyên, và $p$ không chia hết tất cả chúng. Vậy $\lvert P\rvert_v = 1$. @Lem:dbak-gauss đối với $P = a\prod(x - \alpha_i)$ cho $1 = \lvert a\rvert_v\prod_i\max(1, \lvert\alpha_i\rvert_v)$. Lấy lôgarit và cộng trên mọi $v$ hữu hạn. Theo công thức tích, các chỗ hữu hạn cho tổng cộng $r\log a$.
+*Các chỗ hữu hạn.* Cho $v$ là một chỗ hữu hạn của $L$, nằm trên số nguyên tố $p$. Các hệ số của $P$ là số nguyên, và $p$ không chia hết tất cả chúng. Vậy $\lvert P\rvert_v = 1$. @lem:dbak-gauss đối với $P = a\prod(x - \alpha_i)$ cho $1 = \lvert a\rvert_v\prod_i\max(1, \lvert\alpha_i\rvert_v)$. Lấy lôgarit và cộng trên mọi $v$ hữu hạn. Theo công thức tích, các chỗ hữu hạn cho tổng cộng $r\log a$.
 
 *Các chỗ vô hạn.* Theo @eq:dbak-infinite-part, chúng cho tổng của $\log\max(1, \lvert\sigma(\alpha_i)\rvert)$ trên $r$ phép nhúng $\sigma$ của $L$ và trên $i$. Với một $\sigma$ cố định, các số $\sigma(\alpha_i)$ lại là các nghiệm của $P$, theo một thứ tự nào đó. Vậy mỗi $\sigma$ cho $\sum_i\log\max(1, \lvert\alpha_i\rvert) = \log M(P) - \log a$.
 
