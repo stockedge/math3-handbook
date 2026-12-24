@@ -1,7 +1,7 @@
 ---
 title: "Các lũy thừa của 2 gần các lũy thừa của 3"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/01-dbak-opening.md
-source_hash: "ab5d6296"
+source_hash: "580e60f2"
 translator: agent
 reviewed_by: ""
 ---

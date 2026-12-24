@@ -1,7 +1,7 @@
 ---
 title: "Từ 10^15 đến một bảng nhỏ"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/07-dbak-reduction.md
-source_hash: "eb5fa83f"
+source_hash: "894d1dd9"
 translator: agent
 reviewed_by: ""
 ---

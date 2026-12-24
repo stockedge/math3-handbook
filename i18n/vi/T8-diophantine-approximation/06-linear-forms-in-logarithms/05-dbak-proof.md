@@ -1,7 +1,7 @@
 ---
 title: "Phần cuối của chứng minh"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/05-dbak-proof.md
-source_hash: "8e1b4d85"
+source_hash: "43a68f91"
 translator: agent
 reviewed_by: ""
 ---
@@ -43,7 +43,7 @@ khác nhau. Lấy $m = ke_r$ với $k = 0, 1, \dots, L$ trong @eq:dbak-class. C�
 
 Như vậy mọi $p(\lambda)$ bằng $0$. Điều này mâu thuẫn với @prop:dbak-auxiliary. Vậy $\log\alpha_1, \dots, \log\alpha_n$ độc lập tuyến tính trên $\overline{\mathbb{Q}}$.
 
-*Phần 2: cùng với số 1.* Giả sử $1, \log\alpha_1, \dots, \log\alpha_n$ phụ thuộc tuyến tính trên $\overline{\mathbb{Q}}$. Theo phần 1, trong một hệ thức như vậy, hệ số của $1$ khác $0$. Các hệ số khác không cùng bằng $0$. Ta đánh số lại các $\alpha_i$ rồi chia:
+*Phần 2: cùng với số 1.* Giả sử $1, \log\alpha_1, \dots, \log\alpha_n$ phụ thuộc tuyến tính trên $\overline{\mathbb{Q}}$. Theo phần 1, trong một hệ thức như vậy, hệ số của $1$ khác $0$. Các hệ số còn lại không cùng bằng $0$. Ta đánh số lại các $\alpha_i$ rồi chia:
 $$ \beta_0 + \beta_1\log\alpha_1 + \dots + \beta_{n-1}\log\alpha_{n-1} = \log\alpha_n, \qquad \beta_0 \neq 0 . $$ {#eq:dbak-relation-one}
 Lần này cho phép $n = 1$. Trường $K$ và số nguyên $D$ cũng tính đến cả $\beta_0$. Ta đi lại chứng minh và nói những gì thay đổi. Tham số $L$ như cũ, nhưng có thêm một chỉ số và một biến: $\lambda = (\lambda_0, \lambda_1, \dots, \lambda_n)$ với $0 \leq \lambda_i \leq L$ và $m = (m_0, m_1, \dots, m_{n-1})$. Các số $\ell(\lambda)$ và $\gamma_r(\lambda)$ như trong @eq:dbak-gamma, không có $\lambda_0$, và
 $$ \Phi(z_0, \dots, z_{n-1}) = \sum_\lambda p(\lambda)z_0^{\lambda_0}\exp\Bigl(\lambda_n\beta_0z_0 + \sum_{r=1}^{n-1}\gamma_r(\lambda)z_r\log\alpha_r\Bigr) . $$ {#eq:dbak-phi-one}

@@ -1,7 +1,7 @@
 ---
 title: "Các cận tường minh"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/06-dbak-explicit.md
-source_hash: "28fe5447"
+source_hash: "cf14c6c4"
 translator: agent
 reviewed_by: ""
 ---

@@ -10,7 +10,7 @@ Hàm một biến của Gelfond xử lý hai lôgarit. Với $n$ lôgarit, cái 
 
 ## Giả thiết và các hằng số
 
-Cho $\log\alpha_1, \dots, \log\alpha_n$ độc lập tuyến tính trên $\mathbb{Q}$, và giả sử một tổ hợp tuyến tính với các hệ số đại số không cùng bằng không có giá trị $0$. Không số $\log\alpha_i$ nào bằng $0$, nên $n \geq 2$. Ta đánh số các $\alpha_i$ sao cho hệ số cuối cùng khác không, rồi chia cho nó. Ta được các số đại số $\beta_1, \dots, \beta_{n-1}$ với
+Cho $\log\alpha_1, \dots, \log\alpha_n$ độc lập tuyến tính trên $\mathbb{Q}$, và giả sử một tổ hợp tuyến tính của chúng bằng $0$, trong đó các hệ số là số đại số không cùng bằng không. Không số $\log\alpha_i$ nào bằng $0$, nên $n \geq 2$. Ta đánh số các $\alpha_i$ sao cho hệ số cuối cùng khác không, rồi chia cho nó. Ta được các số đại số $\beta_1, \dots, \beta_{n-1}$ với
 $$ \beta_1\log\alpha_1 + \dots + \beta_{n-1}\log\alpha_{n-1} = \log\alpha_n . $$ {#eq:dbak-relation}
 Cho $K \subset \mathbb{C}$ là một trường số chứa mọi $\alpha_i$ và $\beta_r$, và cho $d$ là bậc của nó. Cho $D \geq 1$ là một số nguyên sao cho mọi $D\alpha_i$ và $D\beta_r$ là các số nguyên đại số.
 

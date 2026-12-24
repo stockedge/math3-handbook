@@ -1,7 +1,7 @@
 ---
 title: "Độ cao của một số đại số"
 source: content/T8-diophantine-approximation/06-linear-forms-in-logarithms/02-dbak-height.md
-source_hash: "c60292e8"
+source_hash: "0e1c920c"
 translator: agent
 reviewed_by: ""
 ---

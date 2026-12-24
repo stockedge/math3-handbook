@@ -4764,6 +4764,11 @@ Words that need a choice:
 | place; finite place; infinite place; local degree | chỗ; chỗ hữu hạn; chỗ vô hạn; bậc địa phương |
 | unit; S-unit; S-integer; unit equation | phần tử khả nghịch; phần tử S-khả nghịch; S-số nguyên; phương trình phần tử S-khả nghịch. Đơn vị is the unit of measure and is not used for a unit of a ring |
 | root of unity; reciprocal polynomial | căn của đơn vị, the only use of đơn vị here; đa thức thuận nghịch |
+| multiplicatively independent, dependent; reversed polynomial | độc lập nhân tính, phụ thuộc nhân tính; đa thức đảo ngược |
+| reduction (of Baker and Davenport); first bound (before a reduction) | phép rút gọn; cận ban đầu |
+| computable constant; explicit bound | hằng số tính được; cận tường minh. Hữu hiệu is only for effective |
+| strip, half width (in the reduction); distance to the nearest integer | dải, nửa bề rộng; khoảng cách đến số nguyên gần nhất |
+| imaginary quadratic field with class number one; consecutive powers; exact power (of a prime that divides) | trường bậc hai ảo có số lớp bằng một; hai lũy thừa liên tiếp; lũy thừa đúng |
 | auxiliary function; auxiliary polynomial | hàm phụ trợ; đa thức phụ trợ |
 | exponential polynomial; exponential sum | đa thức mũ; tổng các hàm mũ, or tổng mũ for the sums of T3 and N10 |
 | index (of a polynomial at a point); index (of a sublattice) | chỉ số for both; the text always says chỉ số của $P$ tại điểm or chỉ số của dàn con |
