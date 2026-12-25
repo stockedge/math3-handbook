@@ -149,7 +149,7 @@ The search finds ten equations: $1 + 1 = 2$, $1 + 2 = 3$, $1 + 3 = 4$, $1 + 8 = 
 :::
 
 ::: solution exr:dsun-lean
-The theorem `Polynomial.flt` of Mathlib states Fermat's theorem for polynomials over a field $k$ in which $n \neq 0$: for $n \geq 3$ and nonzero $a$, $b$, $c$ with $a$ and $b$ coprime and $a^n + b^n = c^n$, all three have `natDegree` $0$. Its proof uses `Polynomial.abc`, the theorem of Mason and Stothers. The first part of its conclusion is the claim.
+The theorem `Polynomial.flt` of Mathlib states Fermat's theorem for polynomials over a field $k$ in which $n \neq 0$. For $n \geq 3$ and nonzero $a$, $b$, $c$ with $a^n + b^n = c^n$, all three have `natDegree` $0$, if $a$ and $b$ are coprime. Its proof uses `Polynomial.abc`, the theorem of Mason and Stothers. The first part of its conclusion is the claim.
 
 ```lean
 import Mathlib.NumberTheory.FLT.Polynomial

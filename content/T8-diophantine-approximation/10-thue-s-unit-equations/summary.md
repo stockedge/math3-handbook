@@ -17,4 +17,5 @@ title: Summary
 | --- | --- | --- |
 | $M_S$ | the infinite places of $K$ and the places of the primes in $S$ | @sec:dsun-s-unit |
 | $h(P)$ | the logarithmic height of a point $P = (a : b : c)$ over $K$ | @sec:dsun-s-unit |
+| $A_N(a, b)$ | the form of degree $N$ in Thue's identities | @sec:dsun-s-unit |
 | $\operatorname{rad}(n)$ | the product of the different primes, or monic irreducible factors, that divide $n$ | @sec:dsun-abc |
