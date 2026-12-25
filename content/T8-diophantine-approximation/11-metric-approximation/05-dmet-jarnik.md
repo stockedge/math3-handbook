@@ -11,7 +11,7 @@ For $\tau \geq 2$ the set $W(\tau)$ of the $\xi \in [0, 1)$ with $\lvert\xi - \f
 The **Jarník-Besicovitch theorem** is from 1929 [@jarnik1929] and 1934 [@besicovitch1934]. For $\tau = 2$ the set contains every irrational number of $[0, 1)$ (T1, @prop:cfr-dirichlet), so its dimension is $1$. Let $\tau > 2$ from now on.
 
 ::: figure fig:dmet-dimension {fig=t8-dmet-dimension width=0.75}
-The dimension $\frac2\tau$ of $W(\tau)$. The measure falls from $1$ to $0$ at $\tau = 2$, but the dimension is continuous there. It tends to $0$, the dimension of the set of the Liouville numbers.
+The dimension $\frac2\tau$ of $W(\tau)$. The measure (dashed) falls from $1$ to $0$ at $\tau = 2$, but the dimension is continuous there. It tends to $0$, the dimension of the set of the Liouville numbers.
 :::
 
 ::: proof
@@ -49,7 +49,7 @@ Write $n$ for $n_k$. It is enough that $\frac aq$ lies in the interval $I'$ with
 Choose exactly $m_k$ of them in each interval of $E_{k-1}$, and let $E_k$ be their union. The set $E = \bigcap E_k$ is closed. @fig:dmet-cantor shows the first levels. If $\xi \in E$, then for each $k \geq 1$ there is a reduced fraction with $n_k < q \leq 2n_k$ and $\lvert\xi - \frac aq\rvert \leq \frac12\rho_k < q^{-\tau}$. So $E \subseteq W(\tau)$.
 
 ::: figure fig:dmet-cantor {fig=t8-dmet-cantor width=0.95}
-Three levels for $\tau = \frac52$ with the small values $n_1 = 3$, $n_2 = 30$ and $n_3 = 550$. The second and the third row show one interval of the row above, enlarged. In the third row the intervals are thinner than the lines.
+Three levels for $\tau = \frac52$ with the small values $n_1 = 3$, $n_2 = 30$ and $n_3 = 550$. The second and the third row show one interval of the row above, enlarged. Here all intervals are kept, not only $m_k$ of them. In the third row they are thinner than the lines.
 :::
 
 *The measure.* Give each of the $m_1\cdots m_k$ intervals of $E_k$ the mass $1/(m_1\cdots m_k)$, spread evenly. The distribution functions $F_k$ of these masses satisfy $\lvert F_{k+1} - F_k\rvert \leq 1/(m_1\cdots m_k)$, and they converge uniformly to a continuous increasing function. In this section $\mu$ is the measure that belongs to it (N6, @thm:omeas-stieltjes). It gives each interval of $E_k$ the mass $1/(m_1\cdots m_k)$, and $\mu(E) = 1$.

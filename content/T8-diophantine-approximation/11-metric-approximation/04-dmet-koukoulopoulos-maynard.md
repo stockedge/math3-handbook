@@ -13,7 +13,7 @@ The convergent half is @prop:dmet-convergence. The divergent half is the **Kouko
 1. As in the last section, one may take $\psi \leq \frac12$, and by @thm:dmet-gallagher a positive measure is enough. Look at a range $X \leq q \leq Y$ in which the sum of $\operatorname{leb}(A_q)$ is between $1$ and $2$. It is enough to bound $\sum\sum\operatorname{leb}(A_q \cap A_r)$ over this range by a constant.
 2. A finer count than in @lem:dmet-overlap gives the factors $\varphi(q)/q$ and $\varphi(r)/r$ for most pairs. A bad pair has two properties. The number $\gcd(q, r)$ is large, so that $q\psi(r)$ and $r\psi(q)$ are not small against it. And $qr/\gcd(q, r)^2$ has many small prime divisors.
 3. Join $q$ and $r$ by an edge if the pair is bad. One has to show that this graph has few edges. Suppose that it has many. Then many pairs of numbers have a large common divisor. The question is if there must be a reason for it: one fixed large number that divides many of the $q$.
-4. For one prime $p$ after the other, go to a smaller graph in which the exponent of $p$ is the same for all $q$ on one side, and the same for all $r$ on the other. The step is made so that a quantity does not decrease: it weighs the density of the edges, the measures of the two sides and the gain from the prime $p$. When all primes are done, the common divisor is fixed, and the graph is so dense that the sizes of the numbers contradict the many small primes in $qr/\gcd(q, r)^2$.
+4. For one prime $p$ after the other, go to a smaller graph. In it the exponent of $p$ is the same for all $q$ on one side, and the same for all $r$ on the other. The step is made so that a quantity does not decrease: it weighs the density of the edges, the measures of the two sides and the gain from the prime $p$. When all primes are done, the common divisor is fixed, and the graph is so dense that the sizes of the numbers contradict the many small primes in $qr/\gcd(q, r)^2$.
 
 ::: figure fig:dmet-gcd-graph {fig=t8-dmet-gcd-graph width=0.72}
 A graph of large overlaps for the numbers from $2$ to $60$ and $\psi = \frac18$. An edge joins $q$ and $r$ if $\operatorname{leb}(A_q \cap A_r)$ is at least twice the product of the measures. There are $34$ edges. The six dashed edges join coprime numbers. Numbers without an edge are left out.
@@ -23,7 +23,7 @@ A graph of large overlaps for the numbers from $2$ to $60$ and $\psi = \frac18$.
 
 ## Several numbers
 
-Let $n \geq 2$. For a point $\xi \in [0, 1)^n$ ask for infinitely many $q$ with integers $a_1, \dots, a_n$, all prime to $q$, such that $\lvert\xi_i - \frac{a_i}q\rvert < \frac{\psi(q)}q$ for all $i$. The sets for $q$ are now products of $n$ copies of $A_q$. The factor $\varphi(q)/q$ occurs $n$ times in the measure, and small overlaps win more easily against it.
+Let $n \geq 2$. For a point $\xi \in [0, 1)^n$ ask for infinitely many $q$ with integers $a_1, \dots, a_n$, all prime to $q$, such that $\lvert\xi_i - \frac{a_i}q\rvert < \frac{\psi(q)}q$ for all $i$. The sets for $q$ are now products of $n$ copies of $A_q$. The factor $\varphi(q)/q$ occurs $n$ times in the measure, and this helps against large overlaps.
 
 ::: theorem thm:dmet-pollington-vaughan (Pollington and Vaughan, stated) {lean="none: the proof is not in Mathlib"}
 Let $n \geq 2$ and $\psi \geq 0$. The set of these points has the measure $1$ if $\sum_q\bigl(\psi(q)\frac{\varphi(q)}q\bigr)^n = \infty$, and the measure $0$ if this sum is finite.

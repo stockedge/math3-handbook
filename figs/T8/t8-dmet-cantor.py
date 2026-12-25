@@ -57,7 +57,7 @@ def plot(c):
             if 2 * w > 0.0015:
                 c.polygon([(u - w, y - 0.11), (u + w, y - 0.11), (u + w, y + 0.11), (u - w, y + 0.11)], color=None, fill="accent")
             else:
-                c.segment((u, y - 0.11), (u, y + 0.11), color="accent", width=0.3)
+                c.segment((u, y - 0.11), (u, y + 0.11), color="accent", width=0.6)
         x, p, q = PICK[k]
         u, w = (x - a) * s, half * s
         if k < 2:
