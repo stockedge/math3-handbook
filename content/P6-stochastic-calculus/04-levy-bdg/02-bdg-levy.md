@@ -2,7 +2,7 @@
 title: "Lévy's characterization"
 ---
 
-An $(\mathcal{F}_t)$ Brownian motion $B$ in $\mathbb{R}^d$ gives continuous martingales $B^1, \dots, B^d$ with $B_0 = 0$ and $\langle B^i, B^j \rangle_t = \delta_{ij} t$: the processes $B^i$ and $(B^i)^2 - t$ are martingales by @prop:brown-martingales, and $B^i B^j$ is one for $i \ne j$ because the two factors are independent. The theorem of this section is the converse. No hypothesis on the laws is needed, only continuity and the brackets.
+An $(\mathcal{F}_t)$ Brownian motion $B$ in $\mathbb{R}^d$ gives continuous martingales $B^1, \dots, B^d$ with $B_0 = 0$ and $\langle B^i, B^j \rangle_t = \delta_{ij} t$: the processes $B^i$ and $(B^i)^2 - t$ are martingales by @prop:brown-martingales. For $i \ne j$, the product $B^i B^j$ is a martingale too, because the two factors are independent. The theorem of this section is the converse. No hypothesis on the laws is needed, only continuity and the brackets.
 
 ::: theorem thm:bdg-levy (Lévy's characterization)
 Let $M = (M^1, \dots, M^d)$, where $M^1, \dots, M^d$ are continuous local martingales with $M_0 = 0$ and

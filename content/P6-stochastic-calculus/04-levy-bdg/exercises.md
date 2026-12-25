@@ -33,7 +33,7 @@ Let $B$ be a Brownian motion in $\mathbb{R}^d$ from $0$.
 ::: exercise exr:bdg-cauchy-map {level=2}
 Let $f(z) = (z - i)/(z + i)$.
 
-1. Show that $f$ is analytic on the upper half plane $H$, maps it one to one onto the open unit disc $D$, maps $i$ to $0$, and maps the real line onto the unit circle without the point $1$.
+1. Show that $f$ is analytic on the upper half plane $H$ and maps it one to one onto the open unit disc $D$. Show also that $f(i) = 0$ and that $f$ maps the real line onto the unit circle without the point $1$.
 2. Let $Z$ be a complex Brownian motion from $i$, and $T$ its exit time of $H$. The function $f$ is not analytic on all of $\mathbb{C}$, so @thm:bdg-conformal does not apply as stated. Follow its proof for the stopped process $f(Z_{t \wedge T})$, and use @exr:bdg-finite-clock to write $f(Z_{t \wedge T}) = W_{A_{t \wedge T}}$ with a complex Brownian motion $W$ from $0$. Deduce that $f(Z_T)$ is the exit point of $D$ by $W$, which is uniform on the circle by @prop:bmc-rotation.
 3. Deduce that $Z_T$ has the Cauchy density $1/(\pi (1 + x^2))$, as in @prop:bdg-cauchy-exit.
 :::
