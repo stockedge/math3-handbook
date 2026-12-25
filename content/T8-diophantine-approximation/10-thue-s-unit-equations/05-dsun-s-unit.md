@@ -29,7 +29,7 @@ So $h$ is a norm on $H$, restricted to the lattice of the $S$-units modulo the r
 @fig:dsun-hexagon shows this for $K = \mathbb{Q}$ and $S = \{2, 3\}$. Here $\pm2^a3^b$ has the height $\frac12(\lvert a\log2 + b\log3\rvert + \lvert a\rvert\log2 + \lvert b\rvert\log3)$, and the balls of this norm are hexagons.
 
 ::: figure fig:dsun-hexagon {fig=t8-dsun-hexagon width=0.8}
-The solutions of $x + y = 1$ in $\{2, 3\}$-units, with $x = \pm2^a3^b$ drawn at the point $(a, b)$. The hexagons are the sets of height $\log 2$, $\log 4$ and $\log 9$.
+The solutions of $x + y = 1$ in $\{2, 3\}$-units, with $x = \pm2^a3^b$ drawn at the point $(a, b)$, as a ring for $x < 0$. The hexagons are the sets of height $\log 2$, $\log 4$ and $\log 9$.
 :::
 
 ## Identities between three powers

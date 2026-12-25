@@ -58,7 +58,7 @@ def plot(c):
         c.path(hexagon(math.log(t)), color="series1", width=0.9, closed=True, fill=None)
     c.axes(-3.8, 3.8, -2.4, 2.4, xlabel="a", ylabel="b", xticks=[], yticks=[], zero="", over=0.2)
     for at, k in (((-2.75, 0.22), -3), ((-1.72, 0.22), -2), ((-0.7, 0.22), -1), ((1.25, 0.2), 1), ((2.2, 0.22), 2), ((3.4, 0.22), 3),
-                  ((0.28, 2.22), 2), ((0.32, 1), 1), ((0.36, -1), -1), ((0.36, -2.22), -2)):
+                  ((0.28, 2.22), 2), ((-0.3, 1), 1), ((0.36, -1), -1), ((0.36, -2.22), -2)):
         c.label(at, str(k), pos="center", size="footnotesize")
     for p, signs in SOL.items():
         if 1 in signs:

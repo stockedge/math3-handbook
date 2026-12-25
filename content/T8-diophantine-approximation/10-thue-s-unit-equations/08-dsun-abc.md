@@ -5,7 +5,7 @@ title: Three numbers and their primes
 Let $\operatorname{rad}(n)$ be the product of the different primes that divide $n$. For $3 + 125 = 128$ we have $\operatorname{rad}(abc) = 2 \cdot 3 \cdot 5 = 30$, much less than $c$. For $2 + 3^{10} \cdot 109 = 23^5 = 6436343$ it is $2 \cdot 3 \cdot 23 \cdot 109 = 15042$, and $c = \operatorname{rad}(abc)^{1.6299\ldots}$. Such triples are rare. Among the $151896$ equations $a + b = c$ with coprime $1 \leq a \leq b$ and $c < 1000$, only $31$ have $\operatorname{rad}(abc) < c$ (@fig:dsun-abc).
 
 ::: figure fig:dsun-abc {fig=t8-dsun-abc width=0.85}
-Triples $a + b = c$ of coprime positive integers with $c < 1000$, at the point $(\log\operatorname{rad}(abc), \log c)$. The highest quotient $\log c/\log\operatorname{rad}(abc)$ is $1.4266$, at $3 + 125 = 128$.
+Triples $a + b = c$ of coprime positive integers with $c < 1000$, at the point $(\log\operatorname{rad}(abc), \log c)$, thinned out below the line. The highest quotient $\log c/\log\operatorname{rad}(abc)$ is $1.4266$, at $3 + 125 = 128$.
 :::
 
 ## The conjecture
