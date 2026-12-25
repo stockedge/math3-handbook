@@ -3523,6 +3523,8 @@ symbols:
         meaning: the universal function of one argument, Phi_1(e, x)
       - scope: C5/03-pca
         meaning: a symmetric gauge function, a norm on R^nu that is invariant under permutations and changes of sign
+      - scope: T8/11-metric-approximation
+        meaning: the sum of \varphi(n) for the integers 1 <= n <= x
   - latex: '\operatorname{Gamma}(.)'
     meaning: the gamma distribution with the shape alpha and the rate lambda
     concept: gamma-distribution
@@ -16005,3 +16007,14 @@ symbols:
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
     concept: maximum-codegree
     volume: D7
+  # T8 Diophantine Approximation, Chapter 11
+  - latex: 'A_q'
+    meaning: 'the set of the \xi in [0, 1) at a distance less than \psi(q)/q from a reduced fraction with the denominator q'
+    volume: T8
+  - latex: '\mathrm{Bad}'
+    meaning: 'the set of the badly approximable real numbers'
+    concept: schmidt-game
+    volume: T8
+  - latex: '\mathrm{Bad}(., .)'
+    meaning: 'the set of the badly approximable pairs with the weights i and j, as \mathrm{Bad}(i, j)'
+    volume: T8

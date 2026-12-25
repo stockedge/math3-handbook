@@ -46,7 +46,38 @@ Here are the sums of the lengths from $q = 10$ to $Q$, and the measure of the un
 | $1000$ | $1.3578\ldots$ | $0.8833\ldots$ | $0.3615\ldots$ | $0.3442\ldots$ |
 
 ```go file=examples/T8/metric/dmet_union.go region=union
-GO_UNION
+// UnionBounds returns a lower and an upper bound for the measure of the union
+// of A_q for from <= q <= to. All ends are integers in units of 2^-52, rounded
+// inwards for the lower bound and outwards for the upper bound. The intervals
+// must lie in (0, 1).
+func UnionBounds(from, to int, psi func(int) float64) (lo, hi float64) {
+    const unit = 1 << 52
+    var in, out [][2]int64
+    for q := from; q <= to; q++ {
+        w := psi(q) / float64(q) * unit
+        less, more := int64(w*(1-1e-12)), int64(w*(1+1e-12))+1
+        for a := 1; a < q; a++ {
+            if gcd(a, q) == 1 {
+                floor := int64(a) * unit / int64(q)
+                in = append(in, [2]int64{floor + 1 - less, floor + less})
+                out = append(out, [2]int64{floor - more, floor + 1 + more})
+            }
+        }
+    }
+    return float64(length(in)) / unit, float64(length(out)) / unit
+}
+
+// length returns the length of a union of intervals: sort them by their left
+// ends, and add what each interval has to the right of all earlier ones.
+func length(v [][2]int64) (sum int64) {
+    slices.SortFunc(v, func(x, y [2]int64) int { return cmp.Compare(x[0], y[0]) })
+    end := int64(math.MinInt64)
+    for _, x := range v {
+        sum += max(0, x[1]-max(x[0], end))
+        end = max(end, x[1])
+    }
+    return sum
+}
 ```
 :::
 

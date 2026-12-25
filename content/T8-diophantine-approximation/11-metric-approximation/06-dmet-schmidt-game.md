@@ -77,10 +77,26 @@ Now let Bob play for the fraction $\frac35$, a convergent of $\theta$. Suppose t
 The function `Play` of our program plays for Alice in this case with exact fractions. `Danger` finds the dangerous fractions, and `Away` is the move away from $z$.
 
 ```go file=examples/T8/metric/dmet_game.go region=game
-GO_GAME
+// Play lets Alice play for alpha = beta = 1/2 with c = 1/512. The first ball
+// has the radius 1/64. A stage has two rounds and divides the radius by 16. In
+// stage j the denominators are those with 4^(j-1) <= q < 4^j. It returns the
+// last ball and the number of stages with a dangerous fraction.
+func Play(b Ball, stages int, bob func(Ball) Ball) (last Ball, danger int) {
+    half, c := big.NewRat(1, 2), big.NewRat(1, 512)
+    for q := int64(1); stages > 0; stages, q = stages-1, 4*q {
+        z := b.C
+        if d := Danger(b, q, 4*q, c); len(d) > 0 {
+            z, danger = d[0], danger+1
+        }
+        for range 2 {
+            b = bob(Away(b, z, half))
+        }
+    }
+    return b, danger
+}
 ```
 
-If Bob plays for $\frac12$ in five stages, all points of the last interval share the partial quotients GO_HALF. One is large, but none can be larger than $\frac1c = 512$, by the error of a convergent (T1, @thm:cfr-error).
+If Bob plays for $\frac12$ in five stages, the expansions of all points of the last interval begin with $[0; 2, 47, 1, 1, 5]$. No partial quotient can be larger than $\frac1c = 512$, by the error of a convergent (T1, @thm:cfr-error).
 
 ::: check chk:dmet-schmidt-game
 1. Is the set of the irrational numbers winning?
