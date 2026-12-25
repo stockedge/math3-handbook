@@ -18,7 +18,7 @@ const (
 	sgnSeed   = 41   // ex:bdg-sgn-sample and fig:bdg-histogram
 	supSeed   = 46   // ex:bdg-sup-values, on [0, 1]
 	sup4Seed  = 45   // ex:bdg-sup-values, on [0, 4]
-	exitSeed  = 47   // ex:bdg-exit-time and fig:bdg-exit-laplace
+	exitSeed  = 47   // ex:bdg-exit-time
 	halfSeed  = 44   // ex:bdg-cauchy-half and fig:bdg-cauchy
 	gridSeed  = 48   // exr:bdg-grid-bias
 	sqrtTwoPi = 0.7978845608028654
