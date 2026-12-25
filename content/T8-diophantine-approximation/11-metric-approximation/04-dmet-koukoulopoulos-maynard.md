@@ -31,7 +31,7 @@ Let $n \geq 2$ and $\psi \geq 0$. The set of these points has the measure $1$ if
 
 This is from 1990 [@pollingtonvaughan1990], thirty years before the case $n = 1$.
 
-There is a version with a shift. Let $\gamma$ be a fixed real number, and ask for $\lVert q\xi - \gamma\rVert < \psi(q)$, where the integer next to $q\xi - \gamma$ need not be prime to $q$. The weak inhomogeneous conjecture says that almost every $\xi$ has infinitely many solutions if $\sum_q\psi(q)\varphi(q)/q$ diverges. On 2026-12-25 this is open in the refereed literature that we know. A preprint of September 25, 2026 claims a proof for every $\gamma$ [@openai2026am]; it is not refereed, and nothing here rests on it.
+There is a version with a shift. Let $\gamma$ be a fixed real number, and ask for $\lVert q\xi - \gamma\rVert < \psi(q)$, where the integer next to $q\xi - \gamma$ need not be prime to $q$. The weak inhomogeneous conjecture says that almost every $\xi$ has infinitely many solutions if $\sum_q\psi(q)\varphi(q)/q$ diverges. On 2026-12-25 this is open in the refereed literature that we know. A preprint of September 25, 2026 claims a proof for every $\gamma$ [@openai2026duffin]; it is not refereed, and nothing here rests on it.
 
 ::: check chk:dmet-koukoulopoulos-maynard
 1. Which half of @thm:dmet-koukoulopoulos-maynard has a proof in this chapter?
