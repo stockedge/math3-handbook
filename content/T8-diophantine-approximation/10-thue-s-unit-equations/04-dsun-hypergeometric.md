@@ -74,7 +74,7 @@ so $\lvert\sqrt[3]{2} - p/q\rvert > 1/(2q\lvert a_j\rvert) \geq 1/(2qk_0Q^{r+1})
 $$ \Bigl\lvert\sqrt[3]{2} - \frac pq\Bigr\rvert > \frac{1}{2k_0Q^2(2l_0)^{\kappa-1}q^{\kappa}} = \frac{1.109\ldots\cdot10^{-5}}{q^{\kappa}} \geq \frac{10^{-5}}{q^{2.95}} . $$
 :::
 
-The bound is effective: every constant is explicit. Baker had the exponent $2.955$ and the constant $10^{-6}$ [@baker1964]. Bennett later proved $\lvert\sqrt[3]{2} - p/q\rvert \geq 1/(4q^{5/2})$ for all $q \geq 1$ with the same method and a sharper choice of approximants [@bennett1997].
+The bound is effective: every constant is explicit. If we bound the coefficients of $X_r$ one by one instead of by the estimate of Cauchy, the same proof gives $Q = 898$ and $\kappa = 2.9538\ldots$, below the exponent $2.955$ of Baker. Baker had the exponent $2.955$ and the constant $10^{-6}$ [@baker1964]. Bennett later proved $\lvert\sqrt[3]{2} - p/q\rvert \geq 1/(4q^{5/2})$ for all $q \geq 1$ with the same method and a sharper choice of approximants [@bennett1997].
 
 ::: example ex:dsun-cube-two (The equation x³ - 2y³ = 1)
 Its integer solutions are $(1, 0)$ and $(-1, -1)$.
