@@ -2,7 +2,7 @@
 title: Exact dimension
 ---
 
-For $\tau > 2$ the set $W(\tau)$ has measure $0$, since $\sum q^{1-\tau}$ converges. A number in $W(\tau)$ for some $\tau > 2$ is called **very well approximable**. So almost no number is. But the sets $W(\tau)$ are different from each other, and the Hausdorff dimension shows it (@fig:dmet-dimension).
+For $\tau > 2$ the set $W(\tau)$ has measure $0$, since $\sum q^{1-\tau}$ converges. A number in $W(\tau)$ for some $\tau > 2$ is called **very well approximable**. So almost no number is. But the sets $W(\tau)$ are different from each other, and the [[hausdorff-dimension|Hausdorff dimension]] shows it (@fig:dmet-dimension).
 
 ::: theorem thm:dmet-jarnik-besicovitch (Jarník and Besicovitch) {lean="none: Mathlib has dimH but not this theorem"}
 For $\tau \geq 2$ the set $W(\tau)$ of the $\xi \in [0, 1)$ with $\lvert\xi - \frac aq\rvert < q^{-\tau}$ for infinitely many reduced fractions has the Hausdorff dimension $\frac2\tau$.
@@ -11,7 +11,7 @@ For $\tau \geq 2$ the set $W(\tau)$ of the $\xi \in [0, 1)$ with $\lvert\xi - \f
 The **Jarník-Besicovitch theorem** is from 1929 [@jarnik1929] and 1934 [@besicovitch1934]. For $\tau = 2$ the set contains every irrational number of $[0, 1)$ (T1, @prop:cfr-dirichlet), so its dimension is $1$. Let $\tau > 2$ from now on.
 
 ::: figure fig:dmet-dimension {fig=t8-dmet-dimension width=0.75}
-The dimension $\frac2\tau$ of $W(\tau)$. The measure (dashed) falls from $1$ to $0$ at $\tau = 2$, but the dimension is continuous there. It tends to $0$, the dimension of the set of the Liouville numbers.
+The dimension $\frac2\tau$ of $W(\tau)$. The measure (dashed) falls from $1$ to $0$ at $\tau = 2$, but the dimension is continuous there. It tends to $0$, the dimension of the set of the [[liouville-number|Liouville numbers]].
 :::
 
 ::: proof
