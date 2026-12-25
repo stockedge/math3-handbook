@@ -151,7 +151,8 @@ type Step struct {
 
 // region solve
 
-// Solve finds all integer solutions of s^3 - 9st^2 - 2t^3 = 1.
+// Solve finds all integer solutions of s^3 - 9st^2 - 2t^3 = 1. The first bound
+// is reduced twice.
 func Solve() Data {
 	one := logarithms.Int(1)
 	d := Data{Theta: Roots()}
@@ -188,7 +189,7 @@ func Solve() Data {
 	if !logarithms.FirstBound(one.Div(Max(d.MuA, d.MuB)), d.K0.Log(), d.C, d.First) {
 		panic("equations: the first bound fails")
 	}
-	for m := d.First; ; {
+	for m := d.First; len(d.Rounds) < 2; {
 		r := d.round(m)
 		a, b := int64(0), int64(0)
 		for _, s := range r {
@@ -198,11 +199,7 @@ func Solve() Data {
 				b = max(b, s.Bound)
 			}
 		}
-		next := big.NewInt(max(a, b))
-		if next.Cmp(m) >= 0 {
-			break
-		}
-		d.Rounds, d.BoundA, d.BoundB, m = append(d.Rounds, r), a, b, next
+		d.Rounds, d.BoundA, d.BoundB, m = append(d.Rounds, r), a, b, big.NewInt(max(a, b))
 	}
 	for a := -d.BoundA; a <= d.BoundA; a++ {
 		for b := -d.BoundB; b <= d.BoundB; b++ {

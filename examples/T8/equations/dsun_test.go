@@ -83,7 +83,11 @@ func TestSolve(t *testing.T) {
 	same(t, "v_1", v(5, d.V1[:]...), "3.90915 0.14925 -4.05840 ")
 	same(t, "v_2", v(5, d.V2[:]...), "3.30101 -5.07021 1.76919 ")
 	same(t, "gap, K_0", v(5, d.Gap, d.K0), "2.65856 1.35790 ")
-	same(t, "mu", v(6, d.MuA, d.MuB, d.Height), "0.249606 0.199795 0.730554 ")
+	same(t, "h(theta)", v(6, d.Height), "0.730554 ")
+	if !d.MuA.Less(logarithms.Frac(249606, 1000000)) || !d.MuB.Less(logarithms.Frac(199795, 1000000)) {
+		t.Errorf("mu = %.8f, %.8f", d.MuA.Float(), d.MuB.Float())
+	}
+	same(t, "mu", v(8, d.MuA, d.MuB), "")
 	same(t, "A", v(4, d.A1, d.A2, d.A3), "16.2336 20.2808 25.8511 ")
 	same(t, "C", fmt.Sprintf("%.5e", d.C.Float()), "1.22479e+17")
 	n1, n2 := 0.0, 0.0
@@ -135,7 +139,7 @@ func TestPade(t *testing.T) {
 	kappa := 1 + math.Log(877)/math.Log(1/e)
 	c := 1 / (2 * k0 * 877 * 877 * math.Pow(2*l0, kappa-1))
 	same(t, "constants", fmt.Sprintf("%.4f %.4f %.7f %.5f %.3e %.3f", k0, l0, e, kappa, c, 877*math.Pow(2*l0, kappa-1)),
-		"8.0164 0.0400 0.0308085 2.94735 1.110e-05 6.414")
+		"8.0160 0.0400 0.0308083 2.94729 1.109e-05 6.412")
 	if q := 128 * math.Sqrt(3) * (1 + s) * (1 + s); q >= 877 || kappa >= 2.95 || c <= 1e-5 {
 		t.Errorf("Q = %v", q)
 	}

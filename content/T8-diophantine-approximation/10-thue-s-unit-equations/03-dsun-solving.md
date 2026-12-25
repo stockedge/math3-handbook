@@ -61,7 +61,7 @@ Input: a monic cubic $f$ with three real roots and two fundamental units of $\ma
 
 1. Compute the roots and the numbers $\mu_a$, $\mu_b$, $K_0$, $A_1$, $A_2$, $A_3$ in interval arithmetic.
 2. Solve $B/\mu < \log K_0 + C(1 + \log B)$ for the first bound $M$.
-3. For each $i_0$ and for $a$ and $b$, reduce the bound with @lem:dbak-reduction. Repeat while it decreases.
+3. For each $i_0$ and for $a$ and $b$, reduce the bound with @lem:dbak-reduction. Do this twice.
 4. For all $(a, b)$ in the final box, compute $\pm\varepsilon_1^a\varepsilon_2^b$ exactly, and keep those with no term $\theta^2$.
 5. Add the solutions with $t = 0$.
 :::

@@ -41,7 +41,7 @@ for r in range(13):
 assert list(zip(A, B))[:3] == [(4, 5), (1008, 1270), (382520, 481945)]
 ALPHA = D(2) ** (D(1) / 3)
 ERR = [abs(a * ALPHA - b) for a, b in zip(A, B)]
-K0, Q, L0, E = 8.0164, 877, 0.04, 0.0308085
+K0, Q, L0, E = 8.0160, 877, 0.04, 0.0308083
 S = (D(1) - D(3) / 128).sqrt()
 assert 128 * D(3).sqrt() * (1 + S) ** 2 < 877 and abs(9 * D(3).sqrt() / (128 * (1 + S) ** 2) - D(E)) < D("1e-6")
 UP = [(r, log10(a)) for r, a in enumerate(A)]
