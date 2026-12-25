@@ -35,7 +35,7 @@ Let $I(z)$ be the integral in @eq:dsun-pade-integral. It is a power series in $z
 
 (3) The left side equals $E_rU_{r+1} - E_{r+1}U_r$. It is a polynomial of degree at most $2r+1$ and, by (1), it starts at $z^{2r+1}$. Its coefficient of $z^{2r+1}$ is $e_rU_{r+1}(0) = e_r\binom{2r+2}{r+1}$.
 
-(4) The number $3^kk!\binom{r+1/3}{k} = \prod_{i=0}^{k-1}(3r+1-3i)$ is a product of $k$ terms of an arithmetic progression with difference $-3$. For a prime $p \neq 3$ it has at least as many factors $p$ as $k!$. So $3^{k+v_3(k!)}\binom{r+1/3}{k}$ is an integer, and in the same way $3^{j+v_3(j!)}\binom{-1/3}{j}$. This gives the claim, as $v_3(k!) + v_3(j!) \leq v_3((k+j)!)$. @exr:dsun-denominators asks for the details.
+(4) The number $3^kk!\binom{r+1/3}{k} = \prod_{i=0}^{k-1}(3r+1-3i)$ is a product of $k$ terms of an arithmetic progression with difference $-3$. For a prime $p \neq 3$ each $p^e$ consecutive terms contain a multiple of $p^e$, so the product has at least as many factors $p$ as $k!$. So $3^{k+v_3(k!)}\binom{r+1/3}{k}$ is an integer, and in the same way $3^{j+v_3(j!)}\binom{-1/3}{j}$. This gives the claim, as $v_3(k!) + v_3(j!) \leq v_3((k+j)!)$.
 :::
 
 ## Baker's bound for the cube root of 2
