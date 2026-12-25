@@ -51,7 +51,7 @@ def plot(c):
     c.segment((0, 0), pol(R, 225), color="ink", width=0.6)
     c.label((0, 0.32), r"4\log256", pos="center", size="footnotesize")
     c.point((0, 0), color="ink", r=1.2)
-    for r, deg, name, pos in ((1.45, 16.2, "P", "above"), (4.4, 17.6, "P'", "above")):
+    for r, deg, name, pos in ((1.45, 16.2, "P", "below right"), (4.4, 17.6, "P'", "above")):
         c.segment((0, 0), pol(r, deg), color="series2", width=0.7, dash="dashed")
         c.point(pol(r, deg), name, pos=pos, color="series2", r=2.2, size="footnotesize")
-    c.label((3.3, -0.55), r"h(P') = \Lambda\,h(P)", pos="center", size="footnotesize", halo=True)
+    c.label((4.35, -0.44), r"h(P') = \Lambda\,h(P)", pos="center", size="footnotesize", halo=True)

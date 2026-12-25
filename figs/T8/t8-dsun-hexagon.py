@@ -56,12 +56,15 @@ def plot(c):
     c.view(-4.2, 4.6, -2.7, 2.8)
     for t, dash in ((2, "solid"), (4, "solid"), (9, "solid")):
         c.path(hexagon(math.log(t)), color="series1", width=0.9, closed=True, fill=None)
-    c.axes(-3.8, 3.8, -2.4, 2.4, xlabel="a", ylabel="b", xticks=[-3, -2, -1, 1, 2, 3], yticks=[-2, -1, 1, 2], zero="", over=0.2)
+    c.axes(-3.8, 3.8, -2.4, 2.4, xlabel="a", ylabel="b", xticks=[], yticks=[], zero="", over=0.2)
+    for at, k in (((-2.75, 0.22), -3), ((-1.72, 0.22), -2), ((-0.7, 0.22), -1), ((1.25, 0.2), 1), ((2.2, 0.22), 2), ((3.4, 0.22), 3),
+                  ((0.28, 2.22), 2), ((0.32, 1), 1), ((0.36, -1), -1), ((0.36, -2.22), -2)):
+        c.label(at, str(k), pos="center", size="footnotesize")
     for p, signs in SOL.items():
         if 1 in signs:
             c.point(p, color="series2", r=2.0)
         if -1 in signs:
-            c.point(p, color="ink", r=3.4, hollow=1 not in signs) if 1 not in signs else c.circle(p, 0.13, color="ink", width=0.8)
+            c.circle(p, 0.12, color="ink", width=0.8)
     for t, name in ((2, r"\log2"), (4, r"\log4"), (9, r"\log9")):
         r = math.log(t)
         c.label((0.5 * r / L2, 0.5 * r / L3), name, pos="above right", color="series1", size="footnotesize", gap=1)

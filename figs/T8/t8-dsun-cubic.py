@@ -41,8 +41,7 @@ def branches():
 ALT = ("A curve with three branches in the square with |x| and |y| up to 10. Each branch bends between two of three dashed lines "
        "through 0 and comes close to them. The nine lattice points (1, 0), (0, -1), (-1, 1), (-1, -1), (2, -1), (-1, 2), (5, 4), "
        "(4, -9) and (-9, 5) are marked.")
-NAMED = {(5, 4): ("(5, 4)", "below right"), (4, -9): ("(4, -9)", "left"), (-9, 5): ("(-9, 5)", "above right"),
-         (1, 0): ("(1, 0)", "above right")}
+NAMED = {(5, 4): ("(5, 4)", "below right"), (4, -9): ("(4, -9)", "left"), (-9, 5): ("(-9, 5)", "above right")}
 
 
 @figure("t8-dsun-cubic", size=(3.9, 3.6), aspect="equal", alt=ALT)
@@ -58,6 +57,6 @@ def plot(c):
         c.point(p, color="series2", r=2.0)
     for p, (name, pos) in NAMED.items():
         c.label(p, name, pos=pos, size="footnotesize", halo=True)
-    c.label((B, B / ROOTS[0]), r"x = \theta_1y", pos="below", size="footnotesize", gap=5)
+    c.label((10, 5.7), r"x = \theta_1y", pos="center", size="footnotesize")
     c.label((-B * ROOTS[1], -B), r"x = \theta_2y", pos="below right", size="footnotesize", gap=1)
-    c.label((B, B / ROOTS[2]), r"x = \theta_3y", pos="above", size="footnotesize", gap=7)
+    c.label((10.2, -3.8), r"x = \theta_3y", pos="center", size="footnotesize")

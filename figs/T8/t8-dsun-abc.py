@@ -34,10 +34,10 @@ ALT = ("A cloud of small points in a plane, with log rad(abc) from 0 to 20 on th
 
 @figure("t8-dsun-abc", size=(5.0, 2.9), aspect="auto", alt=ALT)
 def plot(c):
-    c.view(-1.0, 21.5, -0.9, 8.4)
-    c.axes(0, 20.2, 0, 7.6, xlabel=r"\log\mathrm{rad}(abc)", ylabel=r"\log c", xticks=[5, 10, 15, 20], yticks=[2, 4, 6], zero="0", over=0)
+    c.view(-0.8, 20.9, -0.9, 8.4)
+    c.axes(0, 19.8, 0, 7.6, xlabel=r"\log\mathrm{rad}(abc)", ylabel=r"\log c", xticks=[5, 10, 15, 20], yticks=[2, 4, 6], zero="0", over=0)
     c.scatter([(round(x, 3), round(y, 3)) for x, y in CELLS.values()], color="muted", r=0.45)
     c.path([(0, 0), (7.5, 7.5)], color="ink", width=0.8)
     for _, _, _, _, q in HITS:
         c.point(q, color="series2", r=1.5)
-    c.label(HITS[0][4], "3 + 125 = 128", pos="left", size="footnotesize", gap=4)
+    c.label(HITS[0][4], "3 + 125 = 128", pos="left", size="footnotesize", gap=1.2)
