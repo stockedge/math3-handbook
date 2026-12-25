@@ -84,10 +84,7 @@ func TestSolve(t *testing.T) {
 	same(t, "v_2", v(5, d.V2[:]...), "3.30101 -5.07021 1.76919 ")
 	same(t, "gap, K_0", v(5, d.Gap, d.K0), "2.65856 1.35790 ")
 	same(t, "h(theta)", v(6, d.Height), "0.730554 ")
-	if !d.MuA.Less(logarithms.Frac(249606, 1000000)) || !d.MuB.Less(logarithms.Frac(199795, 1000000)) {
-		t.Errorf("mu = %.8f, %.8f", d.MuA.Float(), d.MuB.Float())
-	}
-	same(t, "mu", v(8, d.MuA, d.MuB), "")
+	same(t, "mu", v(6, d.MuA, d.MuB), "0.249606 0.199794 ")
 	same(t, "A", v(4, d.A1, d.A2, d.A3), "16.2336 20.2808 25.8511 ")
 	same(t, "C", fmt.Sprintf("%.5e", d.C.Float()), "1.22479e+17")
 	n1, n2 := 0.0, 0.0

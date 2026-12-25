@@ -36,7 +36,7 @@ Let $(s, t)$ be a solution with $t \neq 0$. Put $\beta_i = s - t\theta_i$, so th
 
 *Sizes.* The smallest gap between two roots is $g = \lvert\theta_1 - \theta_2\rvert = 2.65856$. As $\lvert\beta_{i_0}\rvert \leq 1$, we get $\lvert\beta_l\rvert \geq g\lvert t\rvert - 1 \geq 1.659$ for $l \neq i_0$. So $\lvert\beta_{i_0}\rvert \leq 1/1.659^2 < 0.364$. Put $L = -\log\lvert\beta_{i_0}\rvert > 0$. The other two logarithms are positive with the sum $L$. So all three are at most $L$ in absolute value.
 
-*Exponents.* The vector $(\log\lvert\beta_1\rvert, \log\lvert\beta_2\rvert, \log\lvert\beta_3\rvert)$ equals $av_1 + bv_2$. Two coordinates and an inverse matrix give $\lvert a\rvert \leq \mu_aL$ and $\lvert b\rvert \leq \mu_bL$, where $\mu_a = 0.249606$ and $\mu_b = 0.199795$ are the smallest row sums of the absolute values in the three inverse matrices.
+*Exponents.* The vector $(\log\lvert\beta_1\rvert, \log\lvert\beta_2\rvert, \log\lvert\beta_3\rvert)$ equals $av_1 + bv_2$. Two coordinates and an inverse matrix give $\lvert a\rvert \leq \mu_aL$ and $\lvert b\rvert \leq \mu_bL$, where $\mu_a = 0.249606$ and $\mu_b = 0.199794$ are the smallest row sums of the absolute values in the three inverse matrices.
 
 *The small number.* By @eq:dsun-gamma with $i = i_0$, the number
 $$ \Gamma = \delta\frac{\beta_j}{\beta_k} - 1 = \frac{(\theta_j - \theta_k)\beta_{i_0}}{(\theta_{i_0} - \theta_j)\beta_k}, \qquad \delta = \frac{\theta_{i_0} - \theta_k}{\theta_{i_0} - \theta_j}, $$
