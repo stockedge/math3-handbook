@@ -9,7 +9,7 @@ In this chapter $\alpha$, $\beta$, $\gamma$ and $\xi$ are real numbers, and no l
 ::: definition def:dmet-approximable (The set $W(\psi)$) {lean="none: Mathlib has this set on the circle as AddCircle.addWellApproximable"}
 For $q \geq 1$ let $A_q$ be the set of all $\xi \in [0, 1)$ for which there is an integer $a$ prime to $q$ with
 $$ \Bigl\lvert\xi - \frac aq\Bigr\rvert < \frac{\psi(q)}q . $$ {#eq:dmet-approximable}
-Let $W(\psi)$ be the set of all $\xi$ that lie in $A_q$ for infinitely many $q$. In the case $\psi(q) = q^{1-\tau}$ we write $W(\tau)$.
+Let $W(\psi)$ be the set of all $\xi$ that lie in $A_q$ for infinitely many $q$. The numbers in it are called $\psi$-approximable. In the case $\psi(q) = q^{1-\tau}$ we write $W(\tau)$.
 :::
 
 For given $\xi$ and $q$ only finitely many $a$ satisfy @eq:dmet-approximable. So $W(\psi)$ is the set of the $\xi$ with infinitely many reduced fractions $\frac aq$ with @eq:dmet-approximable. The integer $a$ may be negative or larger than $q$. If the ends of $[0, 1)$ are joined to a circle, then $A_q$ is the union of $\varphi(q)$ intervals of length $2\psi(q)/q$, one round each reduced fraction (@fig:dmet-intervals). The centers have distances of at least $\frac1q$. So for $\psi(q) \leq \frac12$ the intervals are disjoint, and
@@ -81,7 +81,7 @@ func length(v [][2]int64) (sum int64) {
 ```
 :::
 
-The first union seems to fill the circle. This is what we have to prove, and a divergent sum is not enough for it: if all $A_q$ were the same set of measure $\frac12$, the sum would diverge, and half of the numbers would lose. Two facts help. The measure of $W(\psi)$ can only be $0$ or $1$ (@sec:dmet-zero-one), and the sets $A_q$ and $A_r$ do not overlap much on average (@sec:dmet-duffin-schaeffer).
+The first union seems to fill the circle. This is what we have to prove, and a divergent sum is not enough for it. If all $A_q$ were the same set of measure $\frac12$, the sum would diverge, and half of the numbers would lose. Two facts help. The measure of $W(\psi)$ can only be $0$ or $1$ (@sec:dmet-zero-one), and the sets $A_q$ and $A_r$ do not overlap much on average (@sec:dmet-duffin-schaeffer).
 
 ::: check chk:dmet-opening
 1. Let $\psi(q) = 1$ for all $q$. Find $W(\psi)$.

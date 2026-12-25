@@ -15,11 +15,13 @@ The convergent half is @prop:dmet-convergence. The divergent half is the **Kouko
 3. Join $q$ and $r$ by an edge if the pair is bad. One has to show that this graph has few edges. Suppose that it has many. Then many pairs of numbers have a large common divisor. The question is if there must be a reason for it: one fixed large number that divides many of the $q$.
 4. For one prime $p$ after the other, go to a smaller graph. In it the exponent of $p$ is the same for all $q$ on one side, and the same for all $r$ on the other. The step is made so that a quantity does not decrease: it weighs the density of the edges, the measures of the two sides and the gain from the prime $p$. When all primes are done, the common divisor is fixed, and the graph is so dense that the sizes of the numbers contradict the many small primes in $qr/\gcd(q, r)^2$.
 
+@fig:dmet-gcd-graph shows such a graph for a small range.
+
 ::: figure fig:dmet-gcd-graph {fig=t8-dmet-gcd-graph width=0.72}
 A graph of large overlaps for the numbers from $2$ to $60$ and $\psi = \frac18$. An edge joins $q$ and $r$ if $\operatorname{leb}(A_q \cap A_r)$ is at least twice the product of the measures. There are $34$ edges. The six dashed edges join coprime numbers. Numbers without an edge are left out.
 :::
 
-@fig:dmet-gcd-graph shows such a graph for a small range. In $28$ of the $34$ pairs the two numbers have a common divisor greater than $1$, and no edge joins two primes.
+In $28$ of the $34$ pairs the two numbers have a common divisor greater than $1$, and no edge joins two primes.
 
 ## Several numbers
 

@@ -4,7 +4,7 @@ title: "Link: digits and orbits"
 
 This section is for the readers of N16 Ergodic Theory. The later chapters do not depend on it.
 
-## Digits and orbits {#sec:dmet-link-dynamics link=N16}
+## Digits and orbits {#sec:dmet-link-digits link=N16}
 
 Write $\xi = [0; a_1, a_2, \dots]$ as a continued fraction. A large partial quotient $a_{k+1}$ means a good approximation by the convergent $\frac{p_k}{q_k}$, because the error is between $\frac1{(a_{k+1}+2)q_k^2}$ and $\frac1{a_{k+1}q_k^2}$ (T1, @thm:cfr-error). The Gauss map takes away the first partial quotient. So the metric theory of approximation is the theory of the visits of an orbit of this map to the points near $0$.
 

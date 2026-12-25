@@ -10,6 +10,8 @@ Let $\alpha, \beta \in (0, 1)$, and let $S \subseteq \mathbb{R}$. In **Schmidt's
 The set $S$ is $(\alpha, \beta)$-winning if Alice has a strategy that wins against all moves of Bob. It is $\alpha$-winning if it is $(\alpha, \beta)$-winning for each $\beta \in (0, 1)$. It is a **winning set** if it is $\alpha$-winning for some $\alpha$.
 :::
 
+Often Alice wants to stay away from a point $z$, as in @fig:dmet-game.
+
 ::: figure fig:dmet-game {fig=t8-dmet-game width=0.95}
 Two rounds with $\alpha = \beta = \frac12$. One row belongs to each move, and time goes down. The dark interval round $z$ is forbidden. Alice moves away from it twice, and then no move of Bob can reach it.
 :::

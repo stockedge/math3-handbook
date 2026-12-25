@@ -14,7 +14,7 @@ title: Summary
 
 | Symbol | Meaning | Section |
 | --- | --- | --- |
-| $W(\psi)$ | the $\xi \in [0, 1)$ with $\lvert\xi - \frac aq\rvert < \frac{\psi(q)}q$ for infinitely many reduced $\frac aq$ | @sec:dmet-opening |
+| $W(\psi)$ | the set of the $\psi$-approximable numbers of $[0, 1)$ | @sec:dmet-opening |
 | $\Phi(x)$ | the sum of $\varphi(n)$ for $n \leq x$ | @sec:dmet-opening |
 | $\mathrm{Bad}$ | the set of the badly approximable numbers | @sec:dmet-schmidt-game |
 | $\mathrm{Bad}(i, j)$ | the set of the badly approximable pairs with the weights $i$ and $j$ | @sec:dmet-littlewood |
