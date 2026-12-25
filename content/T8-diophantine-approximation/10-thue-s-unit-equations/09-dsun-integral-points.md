@@ -2,7 +2,7 @@
 title: Integral points on curves
 ---
 
-Which plane curves $f(x, y) = 0$ with integer coefficients carry infinitely many points with integer coordinates? Siegel answered the question in 1929.
+Which plane curves $f(x, y) = 0$ carry infinitely many points with integer coordinates? Siegel answered this in 1929.
 
 ::: theorem thm:dsun-siegel (Siegel, stated) {lean="none: Mathlib has neither the genus of a curve in this form nor the theorem"}
 Let $C$ be the curve $f(x, y) = 0$, where $f \in \mathbb{Z}[x, y]$ is irreducible over $\mathbb{C}$. If $C$ has infinitely many points in $\mathbb{Z}^2$, then $C$ has a parametrization by rational functions, and at most two points at infinity on its smooth model.
@@ -21,22 +21,18 @@ Let $f = a(x - r_1)(x - r_2)(x - r_3)$, and put $X = ax$, $Y = ay$ and $e_i = ar
 
 *Squares.* Write $X - e_i = d_iz_i^2$ with an integer $d_i$ that has no square factor $> 1$ and carries the sign. If a prime $p$ divides $X - e_i$ and $X - e_j$ with $i \neq j$, then it divides $e_i - e_j$. If $p$ divides none of the differences, it divides at most one of the three factors, with an even exponent, as the product is $Y^2$. So $d_i$ is $\pm$ a product of different primes that divide $D = (e_1 - e_2)(e_1 - e_3)(e_2 - e_3)$. There are finitely many triples $(d_1, d_2, d_3)$. Fix one.
 
-*Units.* Let $L = \mathbb{Q}(\sqrt{d_1}, \sqrt{d_2}, \sqrt{d_3})$, and let $S$ be the set of the primes of $\mathcal{O}_L$ that divide $D$. Put $w_i = \sqrt{d_i}\,z_i \in \mathcal{O}_L$, so that $w_i^2 = X - e_i$. For $i \neq j$,
-$$ (w_i - w_j)(w_i + w_j) = e_j - e_i . $$ {#eq:dsun-square-units}
-Both factors are in $\mathcal{O}_L$ and divide $D$, so they are $S$-units. The identities
-$$ (w_1 - w_2) + (w_2 - w_3) = w_1 - w_3, \qquad (w_1 + w_2) - (w_2 + w_3) = w_1 - w_3 , $$
-divided by $w_1 - w_3$, are two equations $u + v = 1$ in $S$-units of $L$. By @thm:dsun-s-unit both $\frac{w_1 - w_2}{w_1 - w_3}$ and $\frac{w_1 + w_2}{w_1 - w_3}$ take finitely many values. So does their product $\frac{e_2 - e_1}{(w_1 - w_3)^2}$, and hence so do $w_1 - w_3$, then $w_1 + w_3 = \frac{e_3 - e_1}{w_1 - w_3}$, then $w_1$ and $X = w_1^2 + e_1$.
+*Units.* Let $L = \mathbb{Q}(\sqrt{d_1}, \sqrt{d_2}, \sqrt{d_3})$, and let $S$ be the set of the primes of $\mathcal{O}_L$ that divide $D$. Put $w_i = \sqrt{d_i}\,z_i \in \mathcal{O}_L$, so that $w_i^2 = X - e_i$. For $i \neq j$ we have $(w_i - w_j)(w_i + w_j) = e_j - e_i$. Both factors are in $\mathcal{O}_L$ and divide $D$, so they are $S$-units. The identities $(w_1 - w_2) + (w_2 - w_3) = w_1 - w_3$ and $(w_1 + w_2) - (w_2 + w_3) = w_1 - w_3$, divided by $w_1 - w_3$, are two equations $u + v = 1$ in $S$-units of $L$. By @thm:dsun-s-unit both $\frac{w_1 - w_2}{w_1 - w_3}$ and $\frac{w_1 + w_2}{w_1 - w_3}$ take finitely many values. So does their product $\frac{e_2 - e_1}{(w_1 - w_3)^2}$, and hence so do $w_1 - w_3$, then $w_1 + w_3 = \frac{e_3 - e_1}{w_1 - w_3}$, then $w_1$ and $X = w_1^2 + e_1$.
 :::
 
-With Győry's bound in place of @thm:dsun-s-unit the proof is effective. When the zeros of $f$ are not rational, the same proof works over the field that they generate, and the finiteness of the class group takes the place of the unique factorization of $X - e_i$.
+With Győry's bound in place of @thm:dsun-s-unit the proof is effective. For zeros that are not rational the same proof works over the field that they generate, with the finiteness of the class group.
 
 ::: example ex:dsun-congruent (The curve y² = x³ - x)
-Its integral points are $(0, 0)$, $(1, 0)$ and $(-1, 0)$. Here $f = x(x - 1)(x + 1)$, and a case with $d_i$ goes by hand. For $x \leq -2$ the value is negative. For $x \geq 1$ the numbers $x$ and $x^2 - 1$ are coprime with a square as product. So $x^2 - 1 = s^2$, which gives $(x - s)(x + s) = 1$, $x = 1$ and $s = 0$.
+Its integral points are $(0, 0)$, $(1, 0)$ and $(-1, 0)$. For $x \leq -2$ the value is negative. For $x \geq 1$ the numbers $x$ and $x^2 - 1$ are coprime with a square as product. So $x^2 - 1 = s^2$, which gives $(x - s)(x + s) = 1$, $x = 1$ and $s = 0$.
 :::
 
 ## Integral points by the subspace theorem
 
-In 2002 Corvaja and Zannier gave a new proof of Siegel's theorem that uses no Jacobian [@corvajazannier2002]. Its main case is a curve with at least three points at infinity. Take the functions on $C$ whose poles are at infinity and of order at most $N$. Their space has a dimension of about $N$ times the number of points at infinity, and the functions of a basis take values with bounded denominators at the integral points. Near a point $P$ at infinity we choose another basis, with functions that vanish at $P$ to higher and higher orders. This gives linear forms in the values of the first basis with a small product. The subspace theorem (@thm:dsub-p-adic) puts the integral points on finitely many hyperplane sections, and each of them has finitely many points. A curve of genus at least $1$ with fewer points at infinity is first replaced by an unramified cover with at least three.
+In 2002 Corvaja and Zannier gave a new proof of Siegel's theorem that uses no Jacobian [@corvajazannier2002b]. Its main case is a curve with at least three points at infinity. Take the functions on $C$ whose poles are at infinity and of order at most $N$. A basis takes values with bounded denominators at the integral points. Near a point $P$ at infinity we choose another basis, with functions that vanish at $P$ to higher and higher orders. This gives linear forms in the first basis with a small product. The subspace theorem (@thm:dsub-p-adic) puts the integral points on finitely many hyperplane sections, each with finitely many points. A curve of genus at least $1$ with fewer points at infinity is first replaced by an unramified cover.
 
 ::: check chk:dsun-integral-points
 1. In the proof of @prop:dsun-hyperelliptic for $y^2 = x^3 - x$, which $d_i$ are possible?

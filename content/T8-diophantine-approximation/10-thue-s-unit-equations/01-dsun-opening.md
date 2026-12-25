@@ -4,21 +4,15 @@ title: A curve with few lattice points
 
 How many points with integer coordinates lie on the curve
 $$ x^3 + x^2y - 2xy^2 - y^3 = 1 ? $$ {#eq:dsun-nine}
-A search over the square $\lvert x\rvert, \lvert y\rvert \leq 400$ finds nine:
-$$ (1, 0),\ (0, -1),\ (-1, 1),\ (-1, -1),\ (2, -1),\ (-1, 2),\ (5, 4),\ (4, -9),\ (-9, 5) . $$
-@fig:dsun-cubic shows the curve with its nine points. A search cannot show that there are no more points far out. This chapter gives two ways to show it.
+A search over the square $\lvert x\rvert, \lvert y\rvert \leq 400$ finds nine: $(1, 0)$, $(0, -1)$, $(-1, 1)$, $(-1, -1)$, $(2, -1)$, $(-1, 2)$, $(5, 4)$, $(4, -9)$ and $(-9, 5)$ (@fig:dsun-cubic). A search cannot show that there are no more points far out. This chapter gives two ways to show it.
 
 ::: figure fig:dsun-cubic {fig=t8-dsun-cubic width=0.85}
 The curve @eq:dsun-nine with its nine lattice points and its three asymptotes $x = \theta_iy$, where $\theta_1 = 1.2470$, $\theta_2 = -0.4450$ and $\theta_3 = -1.8019$ are the roots of $t^3 + t^2 - 2t - 1$.
 :::
 
-The left side of @eq:dsun-nine is $(x - \theta_1y)(x - \theta_2y)(x - \theta_3y)$. The numbers $\theta_k = 2\cos(2\pi k/7)$ generate the cubic field of discriminant $49$ of T2 (@ex:unth-real-cubic). Far out, one factor must be small, so $x/y$ is near some $\theta_i$, and the curve hugs its asymptotes.
+The left side of @eq:dsun-nine is $(x - \theta_1y)(x - \theta_2y)(x - \theta_3y)$. The numbers $\theta_k = 2\cos(2\pi k/7)$ generate the cubic field of discriminant $49$ of T2 (@ex:unth-real-cubic). Far out, one factor must be small, so the curve hugs its asymptotes.
 
-Pell's equation $x^2 - 2y^2 = 1$ behaves differently. It has infinitely many solutions, one for each power of $3 + 2\sqrt2$ (@thm:pell-all-solutions). @fig:dsun-pell puts the two curves side by side.
-
-::: figure fig:dsun-pell {fig=t8-dsun-pell width=0.9}
-Left: the hyperbola $x^2 - 2y^2 = 1$ with its lattice points $(1, 0)$, $(3, 2)$, $(17, 12)$ and their mirror images. Right: the curve @eq:dsun-nine on the same scale.
-:::
+Pell's equation $x^2 - 2y^2 = 1$ behaves differently (@fig:dsun-pell). It has infinitely many solutions, one for each power of $3 + 2\sqrt2$ (@thm:pell-all-solutions).
 
 ## The size of a factor
 
@@ -33,12 +27,12 @@ Let $F$ be a binary form of degree $n \geq 3$ with integer coefficients that is 
 Plan of the proof:
 
 1. Factor $F$ over $\mathbb{C}$ and take the root $\alpha_i$ with the smallest factor.
-2. The other factors are of size about $\lvert y\rvert$, so $\lvert x - \alpha_iy\rvert$ is of order $\lvert y\rvert^{1-n}$.
-3. A root that is not real gives a bounded $y$ at once.
-4. A real root gives a fraction $x/y$ that Thue's theorem forbids for large $\lvert y\rvert$.
+2. The other factors are of size about $\lvert y\rvert$, so this one is of order $\lvert y\rvert^{1-n}$.
+3. If $\alpha_i$ is not real, $y$ is bounded.
+4. If $\alpha_i$ is real, Thue's theorem forbids $x/y$ for large $\lvert y\rvert$.
 
 ::: proof
-The coefficient $a_0$ is not $0$, since otherwise $y$ divides $F$. As $F$ is irreducible over $\mathbb{Q}$ and of degree $n \geq 2$, the polynomial $F(t, 1)$ is irreducible of degree $n$, and so its roots $\alpha_1, \dots, \alpha_n$ are simple. Thus $F(x, y) = a_0(x - \alpha_1y)\cdots(x - \alpha_ny)$, and $\gamma = \min_{i\neq j}\lvert\alpha_i - \alpha_j\rvert$ is positive. Put $M = (\lvert m\rvert/\lvert a_0\rvert)^{1/n}$.
+The coefficient $a_0$ is not $0$, since otherwise $y$ divides $F$. So $F(t, 1)$ is irreducible of degree $n$, and its roots $\alpha_1, \dots, \alpha_n$ are simple. Thus $F(x, y) = a_0(x - \alpha_1y)\cdots(x - \alpha_ny)$, and $\gamma = \min_{i\neq j}\lvert\alpha_i - \alpha_j\rvert$ is positive. Put $M = (\lvert m\rvert/\lvert a_0\rvert)^{1/n}$.
 
 *Solutions with $y = 0$.* Then $a_0x^n = m$, which has at most two solutions.
 
@@ -47,14 +41,14 @@ $$ \lvert x - \alpha_iy\rvert \leq \frac{\lvert m\rvert}{\lvert a_0\rvert}\Bigl(
 
 *A root that is not real.* If $\alpha_i \notin \mathbb{R}$, then $\lvert x - \alpha_iy\rvert \geq \lvert\operatorname{Im}\alpha_i\rvert\lvert y\rvert$, since $x$ and $y$ are real. With @eq:dsun-small-factor this gives $\lvert y\rvert^n \leq c_1/\lvert\operatorname{Im}\alpha_i\rvert$.
 
-*A real root.* Let $\alpha_i \in \mathbb{R}$. It has degree $n$, so it is irrational. Write $x/y = p/q$ in lowest terms with $q \geq 1$, so that $q \leq \lvert y\rvert$. Then @eq:dsun-small-factor gives $\lvert\alpha_i - p/q\rvert \leq c_1\lvert y\rvert^{-n} \leq c_1q^{-n}$. Take $\varepsilon = \frac{n-2}4 > 0$ in @thm:dsie-thue, with the exponent $\kappa = \frac n2 + 1 + \varepsilon = \frac{3n+2}4$. For $n = 3$ this is $\kappa = \frac{11}4 < 3$, and $\kappa < n$ for every $n \geq 3$. If $q^{n-\kappa} > c_1$, then $\lvert\alpha_i - p/q\rvert < q^{-\kappa}$, and only finitely many fractions do this. The fractions with $q^{n-\kappa} \leq c_1$ and $\lvert\alpha_i - p/q\rvert \leq c_1$ are finite in number, too. So the fractions $x/y$ of the solutions lie in a finite set.
+*A real root.* Let $\alpha_i \in \mathbb{R}$. It has degree $n$, so it is irrational. Write $x/y = p/q$ in lowest terms with $q \geq 1$, so that $q \leq \lvert y\rvert$. Then @eq:dsun-small-factor gives $\lvert\alpha_i - p/q\rvert \leq c_1\lvert y\rvert^{-n} \leq c_1q^{-n}$. Take $\varepsilon = \frac{n-2}4$ in @thm:dsie-thue, with the exponent $\kappa = \frac n2 + 1 + \varepsilon = \frac{3n+2}4 < n$. If $q^{n-\kappa} > c_1$, then $\lvert\alpha_i - p/q\rvert < q^{-\kappa}$, and only finitely many fractions do this. The fractions with $q^{n-\kappa} \leq c_1$ and $\lvert\alpha_i - p/q\rvert \leq c_1$ are finite in number, too. So the fractions $x/y$ of the solutions lie in a finite set.
 
-*Each fraction gives few solutions.* Fix a fraction $p/q$ in lowest terms. The solutions with $x/y = p/q$ are $(x, y) = (kp, kq)$ with an integer $k \neq 0$, and then $k^nF(p, q) = m$. Here $F(p, q) \neq 0$, as $F(t, 1)$ has no rational root. So at most two values of $k$ occur.
+*Each fraction gives few solutions.* The solutions with $x/y = p/q$ are $(kp, kq)$ with an integer $k \neq 0$ and $k^nF(p, q) = m$, so at most two values of $k$ occur.
 
-The solutions with $\lvert y\rvert < 2M/\gamma$ are finite in number, because $x$ then lies in a bounded set by the same estimate for the smallest factor. This proves the theorem.
+If $\lvert y\rvert < 2M/\gamma$, then $x$ is bounded too, as the smallest factor is at most $M$. This proves the theorem.
 :::
 
-The proof is not effective, because Thue's theorem on approximation gives no bound for the size of the exceptional fractions (@sec:dsie-ineffective). Section 10.2 removes this defect.
+The proof is not effective, because Thue's theorem on approximation gives no bound for the exceptional fractions (@sec:dsie-ineffective). Section 10.2 removes this defect.
 
 ## Reducible forms
 
@@ -70,24 +64,24 @@ In both cases there is an $m \neq 0$ with infinitely many solutions.
 :::
 
 ::: proof
-*The two cases.* If $F = cL^k$ with $L = ax + by$ and $\gcd(a, b) = 1$, then $L(x, y) = 1$ has infinitely many solutions, by Bézout's identity, and there $F = c$. If $F = cQ^k$ with an indefinite irreducible $Q$, then Pell's equation gives infinitely many solutions of $Q(x, y) = a$, where $a$ is the coefficient of $x^2$. @exr:dsun-reducible asks for this computation.
+*The two cases.* If $F = cL^k$ with $L = ax + by$ and $\gcd(a, b) = 1$, then $L = 1$ infinitely often, by Bézout's identity. If $F = cQ^k$, then Pell's equation gives infinitely many solutions of $Q(x, y) = a$, where $a$ is the coefficient of $x^2$. @exr:dsun-reducible asks for this computation.
 
-*All other forms.* Factor $F = c\,G_1^{e_1}\cdots G_s^{e_s}$, where $c$ is an integer and the $G_j$ are irreducible primitive forms with integer coefficients, no two proportional (@thm:pring-gauss-lemma). For a solution of $F(x, y) = m$ each $G_j(x, y)$ is an integer that divides $m$. So it is $\pm$ a divisor of $m$, and it suffices to show that each system $G_j(x, y) = m_j$ ($j = 1, \dots, s$) with given $m_j \neq 0$ has finitely many solutions. We look at three cases.
+*All other forms.* Factor $F = c\,G_1^{e_1}\cdots G_s^{e_s}$, where $c$ is an integer and the $G_j$ are irreducible primitive forms with integer coefficients, no two proportional (@thm:pring-gauss-lemma). For a solution of $F(x, y) = m$ each $G_j(x, y)$ divides $m$. So it suffices to show that each system $G_j(x, y) = m_j$ ($j = 1, \dots, s$) with given $m_j \neq 0$ has finitely many solutions.
 
 - Some $G_j$ has degree at least $3$. Then @thm:dsun-thue applies to $G_j$.
-- $s \geq 2$. Take two of the forms, $G$ and $H$, of degrees $d$ and $e$. They have no common zero on the unit circle, so $\max(\lvert G\rvert, \lvert H\rvert) \geq \delta > 0$ there. For $(x, y)$ at the distance $r$ from $0$, homogeneity gives $r^d\delta \leq \lvert m_G\rvert$ or $r^e\delta \leq \lvert m_H\rvert$, so $r$ is bounded.
-- $F = cG^k$ with one form $G$ of degree $2$ that is irreducible and not indefinite, so definite. Then $\lvert G\rvert \geq \delta > 0$ on the circle, and again $r$ is bounded.
+- $s \geq 2$. Two of the forms, $G$ and $H$, of degrees $d$ and $e$, have no common zero on the unit circle, so $\max(\lvert G\rvert, \lvert H\rvert) \geq \delta > 0$ there. At the distance $r$ from $0$ we get $r^d\delta \leq \lvert G\rvert$ or $r^e\delta \leq \lvert H\rvert$, so $r$ is bounded.
+- $F = cG^k$ with a definite form $G$ of degree $2$. Then $\lvert G\rvert \geq \delta > 0$ on the circle, and again $r$ is bounded.
 
-An irreducible quadratic form is definite or indefinite with a discriminant that is not a square, and a form of degree $1$ is linear. So the forms not covered are exactly the two cases.
+The forms not covered are exactly the two cases.
 :::
 
 So $xy(x + y)$ and $x^2(x^2 - 2y^2)$ take each value $m \neq 0$ only finitely often, while $(x - 2y)^3$ takes the value $1$ infinitely often.
 
 ::: example ex:dsun-nine (The nine solutions)
-The equation @eq:dsun-nine has exactly the nine solutions listed above. The method of Section 10.3, with the fundamental units $\theta$ and $1 + \theta$ of @prop:unth-real-cubic, proves this, and the program of this chapter runs it. The bound and the reduction are the proof: they leave a few pairs of exponents, and a short search over these finds the nine. The search over the square $\lvert x\rvert, \lvert y\rvert \leq 400$ shows only that no other small solution exists. The equation is the case $n = 0$ of the family $x^3 - (n - 1)x^2y - (n + 2)xy^2 - y^3$ of Thomas, whose paper lists the nine solutions [@thomas1990].
+The equation @eq:dsun-nine has exactly the nine solutions listed above. The method of Section 10.3, with the fundamental units $\theta$ and $1 + \theta$ of @prop:unth-real-cubic, proves this, and the program of this chapter runs it. The bound and the reduction leave a few pairs of exponents, and a short search over these finds the nine. The equation is the case $n = 0$ of the family $x^3 - (n - 1)x^2y - (n + 2)xy^2 - y^3$ of Thomas, whose paper lists the nine solutions [@thomas1990].
 :::
 
-The nine solutions come in three groups of three. The substitution $(x, y) \mapsto (y, -x - y)$ has order $3$ and does not change the left side of @eq:dsun-nine. For example, $(5, 4) \mapsto (4, -9) \mapsto (-9, 5)$. It comes from the automorphism $\theta \mapsto \theta^2 - 2$ of the field, which permutes the three roots (@ex:unth-real-cubic).
+The substitution $(x, y) \mapsto (y, -x - y)$ of order $3$ does not change the left side of @eq:dsun-nine. So the solutions come in three groups of three, such as $(5, 4) \mapsto (4, -9) \mapsto (-9, 5)$.
 
 ::: check chk:dsun-opening
 1. Check that $(5, 4)$ and $(-9, 5)$ solve @eq:dsun-nine.

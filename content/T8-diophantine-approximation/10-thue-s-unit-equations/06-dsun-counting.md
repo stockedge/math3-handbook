@@ -2,7 +2,6 @@
 title: Counting and finding
 ---
 
-How many solutions does $x + y = 1$ have, and how do we find them all?
 
 ## Small sets of primes
 
@@ -15,7 +14,7 @@ Take $K = \mathbb{Q}$ and let $S$ be the set of the first $t$ primes. We count t
 | $\{2, 3, 5\}$ | $17$ | $99$ | $3 + 125 = 128$ |
 | $\{2, 3, 5, 7\}$ | $63$ | $375$ | $1 + 4374 = 4375$ |
 
-The first line is @ex:unth-two and the second is @prop:unth-two-three, both with proof. For the last two lines our program lists the equations up to $c = 10^8$, and this shows only that there are at least so many. That the lists are complete rests on the method of de Weger [@deweger1987]. It goes as in Section 10.3. If $a$ is much smaller than $c$, then $\log\frac cb = \sum_{p\in S}n_p\log p$ is tiny, and a lower bound for this linear form bounds the $n_p$. If a high power of a prime $p$ divides $a$, a bound for $p$-adic logarithms takes its place. Then a reduction with lattices brings the bounds down to the size of a search.
+The first line is @ex:unth-two and the second is @prop:unth-two-three, both with proof. For the last two lines our program lists the equations up to $c = 10^8$, and this shows only that there are at least so many. That the lists are complete rests on the method of de Weger [@deweger1987], which goes as in Section 10.3. If $a$ is much smaller than $c$, then $\log\frac cb = \sum_{p\in S}n_p\log p$ is tiny, and a lower bound for this linear form bounds the $n_p$. If a high power of a prime $p$ divides $a$, a bound for $p$-adic logarithms takes its place. Then a reduction with lattices brings the bounds down to the size of a search.
 
 @fig:dsun-counts shows the numbers of pairs with two bounds that hold for every $S$.
 
@@ -33,14 +32,12 @@ Let $K$ have degree $d$, and let $s = \lvert M_S\rvert$ be the number of the inf
 3. There is a number $C$, computable from $K$ and $S$, such that all solutions of $x + y = 1$ in $S$-units have $h(x), h(y) \leq C$.
 :::
 
-Part (1) is due to Evertse [@evertse1984], (2) to Beukers and Schlickewei [@beukersschlickewei1996], and (3) to Győry [@gyory1979]. The first two bounds depend only on the number of primes in $S$. They say nothing about the size of the solutions. Part (3) is effective, and it rests on linear forms in logarithms, also with $p$-adic absolute values. For $K = \mathbb{Q}$ and $t$ primes, (1) gives $3 \cdot 7^{2t+3}$, and (2) with $r = 2t$ gives $2^{16t+8}$.
+Part (1) is due to Evertse [@evertse1984], (2) to Beukers and Schlickewei [@beukersschlickewei1996], and (3) to Győry [@gyory1979]. The first two bounds do not depend on the primes in $S$, only on their number, and they say nothing about the size of the solutions. Part (3) is effective and rests on linear forms in logarithms. For $K = \mathbb{Q}$ and $t$ primes, (1) gives $3 \cdot 7^{2t+3}$, and (2) with $r = 2t$ gives $2^{16t+8}$.
 
 ## Equations of Thue and Mahler
 
 ::: definition def:dsun-thue-mahler (Thue-Mahler equation)
-Let $F$ be a binary form of degree at least $3$ with integer coefficients that is irreducible over $\mathbb{Q}$, and let $p_1, \dots, p_t$ be primes. The equation
-$$ F(x, y) = \pm p_1^{z_1}\cdots p_t^{z_t} $$ {#eq:dsun-thue-mahler}
-in integers $x$, $y$ with $\gcd(x, y) = 1$ and $z_1, \dots, z_t \geq 0$ is a **Thue-Mahler equation**.
+Let $F$ be a binary form of degree at least $3$ with integer coefficients that is irreducible over $\mathbb{Q}$, and let $p_1, \dots, p_t$ be primes. The equation $F(x, y) = \pm p_1^{z_1}\cdots p_t^{z_t}$ in integers $x$, $y$ with $\gcd(x, y) = 1$ and $z_1, \dots, z_t \geq 0$ is a **Thue-Mahler equation**.
 :::
 
 Mahler proved in 1933 that it has finitely many solutions [@mahler1933]. We get this from @thm:dsun-s-unit. Let $L$ be a field that contains all roots $\theta_i$ of $F(t, 1)$. For a large enough $S$ the factors $x - \theta_iy$ of a solution are $S$-units of $L$. Siegel's identity @eq:dsun-siegel-identity, divided by its right side, is an equation $u + v = 1$ in $S$-units, so finitely many coprime pairs $(x, y)$ remain. @exr:dsun-from-units asks for the details. With part (3) of @thm:dsun-bounds the result is effective. For example, $x^3 - 2y^3 = \pm2^{z_1}3^{z_2}$ has the solutions $(1, 0)$, $(0, 1)$, $(1, 1)$, $(1, -1)$, $(2, 1)$ and $(5, 4)$, and up to a common sign no others with $\lvert x\rvert, \lvert y\rvert \leq 60$.

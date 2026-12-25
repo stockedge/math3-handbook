@@ -12,7 +12,7 @@ A solution $(x_1, \dots, x_n)$ of $a_1x_1 + \dots + a_nx_n = 1$ in $S$-units is 
 Assume @thm:dsub-p-adic. Let $K$ be a number field, $S$ a finite set of nonzero primes of $\mathcal{O}_K$, $n \geq 1$ and $a_1, \dots, a_n \in K^\times$. Then $a_1x_1 + \dots + a_nx_n = 1$ has only finitely many nondegenerate solutions in $S$-units of $K$.
 :::
 
-The plan of the proof: the largest term at each place is replaced by the sum, which is $1$. This makes a product of linear forms small, and the subspace theorem gives a linear relation. A relation removes one variable.
+The plan of the proof: at each place we replace the largest term by the sum, which is $1$. This makes a product of linear forms small, and the subspace theorem gives a linear relation, which removes one variable.
 
 ::: proof
 We use induction on $n$, for all $S$ and all $a_i$ at once. For $n = 1$ there is one solution. Let $n \geq 2$. We may enlarge $S$ until all $a_i$ are $S$-units, and then replace $a_ix_i$ by $x_i$. So let all $a_i = 1$.
@@ -28,7 +28,7 @@ since $\lvert x_i\rvert_v = 1$ outside $M_S$. A bound for $H(x)$ bounds the heig
 
 The theorem is not effective for $n \geq 3$, since the subspace theorem is not. The number of nondegenerate solutions has a bound that depends only on $n$ and the rank of the group [@evertseschlickeweischmidt2002].
 
-*Zero partial sums.* An arbitrary solution of $x_1 + \dots + x_n = 1$ splits into a nondegenerate part with the sum $1$ and blocks with the sum $0$. In a block with no smaller zero sum the quotients of the terms take finitely many values, again by the theorem, and one common factor is free. So the solutions lie in finitely many families, each with one free $S$-unit for each block.
+*Zero partial sums.* Every solution of $x_1 + \dots + x_n = 1$ splits into a nondegenerate part with the sum $1$ and minimal blocks with the sum $0$. In a block the quotients of the terms take finitely many values, again by the theorem. So the solutions lie in finitely many families, each with one free $S$-unit for each block.
 
 ## Zeros of recurrences
 
@@ -37,12 +37,10 @@ Assume @thm:dsub-p-adic. Let $u_m = c_1\alpha_1^m + \dots + c_k\alpha_k^m$ for $
 :::
 
 ::: proof
-For $k = 1$, $u_m = c_1\alpha_1^m$ is never $0$. Let $k \geq 2$, and let $K$ contain all $c_i$ and $\alpha_i$. Choose $S$ so that all of them are $S$-units. If $u_m = 0$, then
-$$ \sum_{i=1}^{k-1}\Bigl(-\frac{c_i}{c_k}\Bigr)\Bigl(\frac{\alpha_i}{\alpha_k}\Bigr)^m = 1 . $$
-Remove a largest set of terms with the sum $0$. By @thm:dsun-many the powers $(\alpha_i/\alpha_k)^m$ of the remaining terms take finitely many values. At least one term remains, and as $\alpha_i/\alpha_k$ is not a root of unity, each value occurs for at most one $m$.
+For $k = 1$, $u_m = c_1\alpha_1^m$ is never $0$. Let $k \geq 2$, and let $K$ contain all $c_i$ and $\alpha_i$. Choose $S$ so that all of them are $S$-units. If $u_m = 0$, then $\sum_{i<k}(-c_i/c_k)(\alpha_i/\alpha_k)^m = 1$. Remove a largest set of terms with the sum $0$. By @thm:dsun-many the powers $(\alpha_i/\alpha_k)^m$ of the remaining terms take finitely many values. At least one term remains, and as $\alpha_i/\alpha_k$ is not a root of unity, each value occurs for at most one $m$.
 :::
 
-A recurrence $u_{m+k} = s_1u_{m+k-1} + \dots + s_ku_m$ with $s_k \neq 0$, whose characteristic polynomial has simple roots, has this form after we drop the roots with $c_i = 0$ (@prop:eig-recurrence). For $u_{m+2} = u_{m+1} - 2u_m$ with $u_0 = 0$ and $u_1 = 1$ the zeros are finitely many, because the quotient $\frac{1 + \sqrt{-7}}{1 - \sqrt{-7}} = \frac{-3 + \sqrt{-7}}{4}$ of the roots is not an algebraic integer, so not a root of unity. The hypothesis on the quotients is needed: $1^m + (-1)^m$ is $0$ for every odd $m$. By the theorem of Skolem, Mahler and Lech the zeros of a linear recurrence always form a finite set together with finitely many arithmetic progressions. Skolem proved this over $\mathbb{Q}$ with $p$-adic series [@skolem1934].
+A recurrence $u_{m+k} = s_1u_{m+k-1} + \dots + s_ku_m$ with $s_k \neq 0$, whose characteristic polynomial has simple roots, has this form after we drop the roots with $c_i = 0$ (@prop:eig-recurrence). For $u_{m+2} = u_{m+1} - 2u_m$ with $u_0 = 0$ and $u_1 = 1$ the zeros are finitely many, because the quotient $\frac{1 + \sqrt{-7}}{1 - \sqrt{-7}} = \frac{-3 + \sqrt{-7}}{4}$ of the roots is not an algebraic integer. The hypothesis on the quotients is needed: $1^m + (-1)^m$ is $0$ for every odd $m$. By the theorem of Skolem, Mahler and Lech the zeros of a linear recurrence always form a finite set together with finitely many arithmetic progressions. Skolem proved this over $\mathbb{Q}$ with $p$-adic series [@skolem1934].
 
 ::: check chk:dsun-more
 1. Is $(2, -1, 3, -3)$ a nondegenerate solution of $x_1 + x_2 + x_3 + x_4 = 1$?
