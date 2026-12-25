@@ -2,7 +2,7 @@
 title: The equation x + y = 1 in S-units
 ---
 
-T2 stated without proof that $x + y = 1$ has finitely many solutions in $S$-units (@thm:unth-s-unit-equation). We now prove it. The proof uses no approximation theorem. It uses explicit polynomial identities, in the spirit of Thue, and the geometry of the height on the group of $S$-units.
+T2 stated without proof that $x + y = 1$ has finitely many solutions in $S$-units (@thm:unth-s-unit-equation). We now prove it. The proof uses no approximation theorem. It uses explicit identities between powers, and the geometry of the height on the group of $S$-units.
 
 In this section $K$ is a number field of degree $d$, and $S$ is a finite set of nonzero primes of $\mathcal{O}_K$. We write $M_S$ for the set of the infinite places of $K$ and the places of the primes in $S$. Absolute values are normalized as in @def:dbak-height, so that the product formula holds, and $d_v$ is the local degree. For a point $P = (a : b : c)$ with coordinates in $K$, not all $0$, put $\lVert P\rVert_v = \max(\lvert a\rvert_v, \lvert b\rvert_v, \lvert c\rvert_v)$ and $h(P) = \frac1d\sum_v\log\lVert P\rVert_v$. By the product formula $h(P)$ does not depend on the choice of the coordinates.
 
@@ -19,17 +19,17 @@ For $u \in \mathcal{O}_{K,S}^{\times}$ let $\ell(u) = (\log\lvert u\rvert_v)_{v 
 2. For each $T$ only finitely many $u \in \mathcal{O}_{K,S}^{\times}$ have $h(u) \leq T$.
 3. $\ell(u) = 0$ exactly when $u$ is a root of unity, and $\ell(\mathcal{O}_{K,S}^{\times})$ is a lattice that spans the hyperplane $H$ of the vectors with coordinate sum $0$.
 
-So $h$ is the restriction of the norm $w \mapsto \frac{1}{2d}\sum_v\lvert w_v\rvert$ on $H$ to the lattice of the $S$-units modulo the roots of unity.
+So $h$ is a norm on $H$, restricted to the lattice of the $S$-units modulo the roots of unity.
 :::
 
 ::: proof
-(1) By the product formula $\sum_v\ell_v(u) = 0$, so the positive parts and the negative parts have the same sum, and $h(u) = \frac1d\sum_v\max(0, \ell_v(u))$ is half of the sum of the absolute values. (2) is the theorem of Northcott (@thm:dbak-northcott), as all $u$ lie in $K$. (3) If $\ell(u) = 0$, then $h(u^n) = 0$ for all $n$, and by (2) two powers of $u$ agree, so $u$ is a root of unity. The converse follows from $\lvert\zeta\rvert_v^n = 1$. By (1) and (2) the image is discrete, so it is a lattice. Its rank is the rank $r_1 + r_2 - 1 + \lvert S\rvert = \lvert M_S\rvert - 1$ of @thm:unth-s-units, which is $\dim H$. The kernel is the finite group $\mu_K$.
+(1) By the product formula $\sum_v\ell_v(u) = 0$, so the positive parts and the negative parts have the same sum, and $h(u) = \frac1d\sum_v\max(0, \ell_v(u))$ is half of the sum of the absolute values. (2) is the theorem of Northcott (@thm:dbak-northcott), as all $u$ lie in $K$. (3) If $\ell(u) = 0$, then $h(u^n) = 0$ for all $n$, and by (2) two powers of $u$ agree, so $u$ is a root of unity. The converse follows from $\lvert\zeta\rvert_v^n = 1$. By (1) and (2) the image is discrete, so it is a lattice. Its rank is the rank $r_1 + r_2 - 1 + \lvert S\rvert = \lvert M_S\rvert - 1$ of @thm:unth-s-units, which is $\dim H$.
 :::
 
 @fig:dsun-hexagon shows this for $K = \mathbb{Q}$ and $S = \{2, 3\}$. Here $\pm2^a3^b$ has the height $\frac12(\lvert a\log2 + b\log3\rvert + \lvert a\rvert\log2 + \lvert b\rvert\log3)$, and the balls of this norm are hexagons.
 
 ::: figure fig:dsun-hexagon {fig=t8-dsun-hexagon width=0.8}
-The solutions of $x + y = 1$ in $\{2, 3\}$-units, with $x = \pm2^a3^b$ drawn at the point $(a, b)$. The hexagons are the sets of height $\log 2$, $\log 4$ and $\log 9$. The largest solutions are $9 - 8 = 1$ and its images under $x \mapsto 1 - x$ and $x \mapsto 1/x$.
+The solutions of $x + y = 1$ in $\{2, 3\}$-units, with $x = \pm2^a3^b$ drawn at the point $(a, b)$. The hexagons are the sets of height $\log 2$, $\log 4$ and $\log 9$.
 :::
 
 ## Identities between three powers
@@ -48,11 +48,11 @@ Let $c = a + b$.
 For $N = 0$ the identity is $a + b = c$. For $N = 1$ it is $(2a + 4b)a^3 - (4a + 2b)b^3 = (2a - 2b)c^3$, and for $N = 2$ the coefficients are $A_2 = 6a^2 + 21ab + 21b^2$ and $C_2 = 6a^2 - 9ab + 6b^2$. The program of this chapter checks (1) and (3) for $N \leq 8$.
 
 ::: proof
-Let $T$ be the space of triples $(A, B, C)$ of forms of degree $N$ with $Aa^m + Bb^m = Cc^m$. Put $a = 1$ and $b = -z$. Then $A(1, -z) - (1-z)^mC(1, -z) = z^mB(1, -z)$, so the pair $(A(1, -z), C(1, -z))$ lies in the space $V$ of the proof of @prop:dsun-pade-root, with $r = N$ and the exponent $m$ in place of $\frac13$. That proof gives $\dim V \leq 1$ here too. At its end, $(1-z)^mB_1$ has degree at least $m > N$ unless $B_1 = 0$. As $B$ is determined by $A$ and $C$, $\dim T \leq 1$.
+Let $T$ be the space of triples $(A, B, C)$ of forms of degree $N$ with $Aa^m + Bb^m = Cc^m$. Put $a = 1$ and $b = -z$. Then $(A(1, -z), C(1, -z))$ lies in the space $V$ of the proof of @prop:dsun-pade-root, with $r = N$ and the exponent $m$ in place of $\frac13$. That proof gives $\dim V \leq 1$ here too: at its end, $(1-z)^mB_1$ has degree at least $m > N$ unless $B_1 = 0$. As $B$ is determined by $A$ and $C$, $\dim T \leq 1$.
 
 Part (1) of @prop:dsun-pade-root holds for every real exponent in place of $\frac13$, with the same proof. For the exponent $m$ and $r = N$ it gives $X_N(z) = A_N(1, -z)$ and a polynomial $U_N$ such that $X_N - (1-z)^mU_N = z^mR(z)$ with $\deg R \leq N$ and $R(0) = (-1)^N\binom{3N+1}{N}$. In homogeneous form this is an element $(A_N, B', C')$ of $T$ with $B'(1, 0) = R(0)$ and $C'(1, 0) = A_N(1, 0)$.
 
-Two substitutions map $T$ to itself. Exchanging $a$ and $b$ gives $(B'(b, a), A_N(b, a), C'(b, a)) \in T$. The substitution $(a, b) \mapsto (a + b, -b)$ maps $(a, b, c)$ to $(c, -b, a)$, and as $m$ is odd it gives $(C'(c, -b), B'(c, -b), A_N(c, -b)) \in T$. Each substitution is its own inverse, so it multiplies the elements of $T$ by $\pm1$. A comparison of the coefficients of $a^N$ shows that $B' = B_N$ and $C' = C_N$. This is (1).
+Two substitutions map $T$ to itself. Exchanging $a$ and $b$ exchanges the first two forms. The substitution $(a, b) \mapsto (a + b, -b)$ maps $(a, b, c)$ to $(c, -b, a)$, and as $m$ is odd it exchanges the first and the third form. Each substitution is its own inverse, so it multiplies the elements of $T$ by $\pm1$. A comparison of the coefficients of $a^N$ shows that $B' = B_N$ and $C' = C_N$. This is (1).
 
 (2) We have $\binom{3N+1}{k} \leq 2^{3N+1}$ and $\binom{2N-k}{N} \leq 4^N$. The forms $B_N$ and $A_N$ have the same coefficients, and the substitution in $C_N$ multiplies the bound by at most $2^N$.
 
@@ -61,7 +61,7 @@ Two substitutions map $T$ to itself. Exchanging $a$ and $b$ gives $(B'(b, a), A_
 
 ## The proof of the theorem
 
-The plan of the proof: we attach to each solution a direction in a space of fixed dimension. For two large solutions with nearly the same direction, Thue's identity of a suitable degree $N$ gives a nonzero number $\Delta_N$ that is too small at the places of $M_S$, against the product formula. Part (3) of @lem:dsun-syzygy gives a nonzero $\Delta_N$ for $N$ or $N + 1$. Finitely many directions cover all solutions.
+The plan of the proof: each solution has a direction in a space of fixed dimension. For two large solutions with nearly the same direction, Thue's identity of a suitable degree $N$ gives a number $\Delta_N$ that is too small for the product formula. Part (3) of @lem:dsun-syzygy shows that it is not $0$ for $N$ or $N + 1$. Finitely many directions cover all solutions.
 
 ::: proof
 A solution $(x, y)$ gives the point $P = (a : b : c) = (x : y : 1)$ with $a + b = c$ and $a, b, c \in \mathcal{O}_{K,S}^{\times}$. For $v \in M_S$ let $\alpha_v$, $\beta_v$, $\gamma_v$ be the logarithms of $\lvert a\rvert_v/\lVert P\rVert_v$, $\lvert b\rvert_v/\lVert P\rVert_v$ and $\lvert c\rvert_v/\lVert P\rVert_v$. They are at most $0$, and one of them is $0$. As one of $a, b, c$ is the sum or the difference of the other two, the middle one is at least $-d_v\log 2$ at an infinite place and $0$ at a finite place. By the product formula for $abc$,
@@ -86,10 +86,10 @@ If $\Delta_N \neq 0$, the left side is $0$ by the product formula. So if $h(P) >
 :::
 
 ::: figure fig:dsun-cones {fig=t8-dsun-cones width=0.85}
-The proof of @thm:dsun-s-unit in a plane picture. The directions are covered by narrow cones. Inside the circle of radius $4\log256$ there are finitely many solutions. In one cone, two solutions have heights in the ratio $\Lambda$, and the identity of degree $N$ with $2N + 1$ near $\Lambda$ excludes the second one.
+The proof of @thm:dsun-s-unit in a plane picture. Inside the circle of radius $4\log256$ there are finitely many solutions. For two solutions in one narrow cone with heights in the ratio $\Lambda$, the identity of degree $N$ with $2N + 1$ near $\Lambda$ excludes the second one.
 :::
 
-The proof bounds the number of solutions: at most four in each cube, and the small ones. It gives no bound for the heights of the large solutions, so it is not effective. Section 10.6 gives effective bounds, from linear forms in logarithms.
+The proof bounds the number of the solutions but not their heights, so it is not effective. Section 10.6 states effective bounds.
 
 ::: check chk:dsun-s-unit
 1. Check the identity of @lem:dsun-syzygy for $N = 1$ at $a = 1$, $b = 2$.
