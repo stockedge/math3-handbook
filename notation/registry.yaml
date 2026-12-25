@@ -5865,9 +5865,6 @@ symbols:
         meaning: 'the absolute logarithmic Weil height of an algebraic number \alpha, as h(\alpha)'
       - scope: D7/07-sunflowers
         meaning: the entropy, to the base 2, of a variable with two values and the probabilities x and 1 - x
-      - scope: T8/10-thue-s-unit-equations
-        meaning: 'the logarithmic Weil height of an algebraic number, as h(\alpha), and the logarithmic height of a point P with projective coordinates in a number field, as h(P)'
-        concept: logarithmic-weil-height
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -12454,7 +12451,7 @@ symbols:
       - scope: T8/06-linear-forms-in-logarithms
         meaning: 'the number \alpha_1^{b_1} \cdots \alpha_n^{b_n} - 1 for algebraic numbers \alpha_i and integers b_i'
       - scope: T8/10-thue-s-unit-equations
-        meaning: 'a number of the form lpha_0lpha_1^{b_1} \cdots lpha_r^{b_r} - 1, a small quotient minus 1'
+        meaning: 'a number of the form \alpha_0\alpha_1^{b_1} \cdots \alpha_r^{b_r} - 1, a small quotient minus 1'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
