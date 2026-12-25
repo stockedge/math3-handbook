@@ -58,7 +58,7 @@ Assume @thm:dbak-baker-wustholz. Let $F$ be an irreducible binary form of degree
 We may assume that $F$ is monic. Let $(x, y)$ be a solution with $\lvert y\rvert \geq Y_0$, and take $\Lambda$ from @prop:dsun-to-logarithms. Leave out the terms with $\alpha_l = 1$ or $b_l = 0$. The other numbers are in the splitting field of $F(t, 1)$, of degree $d \leq n!$, and there are at most $r + 2 \leq n + 1$ of them. All coefficients are at most $B = \max(3, c_3\log\lvert y\rvert)$ in absolute value. As $\Lambda \neq 0$, @thm:dbak-baker-wustholz gives a computable $C$ with $\log\lvert\Lambda\rvert > -C\log B$. Hence $n\log\lvert y\rvert < \log c_2 + C\log\max(3, c_3\log\lvert y\rvert)$. The right side grows like $\log\log\lvert y\rvert$, so $\lvert y\rvert$ is bounded by a computable number, and with it $\lvert x\rvert \leq \lvert m\rvert^{1/n} + \max_l\lvert\theta_l\rvert\lvert y\rvert$.
 :::
 
-The theorem is due to Baker in 1968 [@baker1968]. The unknown solution enters the linear form only through the exponents $b_l$, and the lower bound $e^{-C\log B}$ beats the upper bound, which is of the shape $e^{-cB}$. The bound is huge, but the reduction of Section 6.7 brings it down.
+The theorem is due to Baker in 1968 [@baker1968b]. The unknown solution enters the linear form only through the exponents $b_l$, and the lower bound $e^{-C\log B}$ beats the upper bound, which is of the shape $e^{-cB}$. The bound is huge, but the reduction of Section 6.7 brings it down.
 
 ## An exponent below the degree
 

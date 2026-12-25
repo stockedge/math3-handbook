@@ -3913,6 +3913,8 @@ symbols:
         meaning: 'the translation length of an isometry g'
       - scope: G9/10-exotic-spheres
         meaning: 'Milnor''s invariant modulo 7 of a boundary M of dimension 7, as \ell(M)'
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'the vector of the logarithms \log|u|_v of an S-unit u for the places v in M_S, as \ell(u)'
   - latex: '\mathbf{T}(.)'
     meaning: the unit tangent vector of a regular curve
     concept: frenet-frame
@@ -4434,6 +4436,8 @@ symbols:
     local:
       - scope: A7/01-prime-spectrum
         meaning: the radical of an ideal I, the elements with a power in I, as \operatorname{rad}(I)
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'the product of the different primes that divide an integer n, as \operatorname{rad}(n), or of the different monic irreducible factors of a polynomial'
   - latex: '(n_+, n_-)'
     meaning: the signature of a real quadratic form, the numbers of positive and of negative squares
     concept: signature
@@ -5861,6 +5865,9 @@ symbols:
         meaning: 'the absolute logarithmic Weil height of an algebraic number \alpha, as h(\alpha)'
       - scope: D7/07-sunflowers
         meaning: the entropy, to the base 2, of a variable with two values and the probabilities x and 1 - x
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'the logarithmic Weil height of an algebraic number, as h(\alpha), and the logarithmic height of a point P with projective coordinates in a number field, as h(P)'
+        concept: logarithmic-weil-height
   - latex: '.^{+}'
     meaning: the successor cardinal of kappa, the least cardinal larger than kappa
     concept: aleph
@@ -12446,6 +12453,8 @@ symbols:
         meaning: the width of a resonance, minus twice the imaginary part of the pole in the energy
       - scope: T8/06-linear-forms-in-logarithms
         meaning: 'the number \alpha_1^{b_1} \cdots \alpha_n^{b_n} - 1 for algebraic numbers \alpha_i and integers b_i'
+      - scope: T8/10-thue-s-unit-equations
+        meaning: 'a number of the form lpha_0lpha_1^{b_1} \cdots lpha_r^{b_r} - 1, a small quotient minus 1'
   - latex: 'T^n'
     meaning: the n-dimensional torus (R/2 pi Z)^n, with n angles modulo 2 pi
     concept: torus
@@ -15999,3 +16008,12 @@ symbols:
     meaning: 'the number of edges of a hypergraph \mathcal{H} that contain a set T of vertices, as d_{\mathcal{H}}(T)'
     concept: maximum-codegree
     volume: D7
+  # T8 Diophantine Approximation, Chapter 10
+  - latex: 'M_S'
+    meaning: 'the infinite places of a number field together with the places of the primes in the finite set S'
+    concept: place-of-number-field
+    volume: T8
+  - latex: 'A_N(., .)'
+    meaning: 'the form of degree N in a and b that multiplies a^{2N+1} in the identity of Thue between the powers a^{2N+1}, b^{2N+1} and (a+b)^{2N+1}; B_N and C_N multiply the other two powers'
+    concept: pade-approximant
+    volume: T8
