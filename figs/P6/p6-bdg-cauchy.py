@@ -47,7 +47,7 @@ ALT = ("A histogram of bars over the interval from -5 to 5, highest near 0 at ab
 
 @figure("p6-bdg-cauchy", size=(FULL * 0.75, 2.1), aspect="auto", alt=ALT)
 def cauchy_exit(c):
-    c.axes(-5, 5, 0, 0.35, xlabel="x", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.1, 0.2, 0.3], over=0.25,
+    c.axes(-5, 5, 0, 0.35, xlabel="x", ylabel="", xticks=[-4, -2, 0, 2, 4], yticks=[0.1, 0.2, 0.3], over=0.05,
            origin=(-5, 0), zero="")
     bars(c, EDGES, HEIGHTS)
     c.path(curve(cauchy, -5, 5), color="ink", width=0.7, dash="dashed")

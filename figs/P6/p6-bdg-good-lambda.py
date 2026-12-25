@@ -30,7 +30,7 @@ ALT = ("Two panels. The first one shows the absolute value of a Brownian path on
 @figure("p6-bdg-good-lambda", size=(FULL, 2.1), panels=2, share=False, aspect="auto", alt=ALT)
 def good_lambda(a, b):
     a.axes(0, 4, 0, 2.6, xlabel="t", ylabel="", xticks=[1, 2, 3, 4], yticks=[1, 2], over=0.2)
-    a.region([(S1, 0), (R, 0), (R, 2.6), (S1, 2.6)], color="muted", k=0.15)
+    a.region([(S1, 0), (R, 0), (R, 2.6), (S1, 2.6)], color="muted", k=0.85)
     a.path([(0, 1), (4, 1)], color="muted", width=0.5, dash="dashed")
     a.path([(0, 2), (4, 2)], color="muted", width=0.5, dash="dashed")
     a.curve(thin(T, A, 300), color="series1", width=0.5)

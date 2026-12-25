@@ -28,7 +28,8 @@ ALT = ("Two panels. The first one shows a ragged planar path from the origin tha
 
 @figure("p6-bdg-conformal", size=(FULL, 2.6), panels=2, share=False, ratios=(0.6, 1), aspect="equal", alt=ALT)
 def conformal(a, b):
-    a.axes(-1.5, 1.5, -3.5, 4.8, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-3, 3], over=0.2)
+    a.axes(-1.5, 1.5, -3.5, 4.8, xlabel="x", ylabel="y", xticks=[-1, 1], yticks=[-2, 2, 4], over=0.2,
+           zero="")
     a.path([(-1.5, math.pi), (1.5, math.pi)], color="muted", width=0.5, dash="dashed")
     a.path([(-1.5, -math.pi), (1.5, -math.pi)], color="muted", width=0.5, dash="dashed")
     a.curve([(round(float(x), 3), round(float(y), 3)) for x, y in zip(X[::2], Y[::2])], color="series1", width=0.4)

@@ -54,7 +54,8 @@ assert all(abs(m - moment(p)) < 4 * se for p, m, se in DOTS)
 assert moment(4) < 6.5 and all(moment(p) > lower(p) for p in PS)
 
 ALT = ("A plot against p from 0 to 4. A solid curve starts at 1 and rises to about 5.9 at p = 4. A dashed curve "
-       "below it also starts at 1 and rises to 3. A horizontal line stays at the height 1. Dots at p = 0.5, 1, "
+       "below it also starts at 1, dips to about 0.8 near p = 1, comes back to 1 at p = 2, and rises to 3 at p = 4. "
+       "A horizontal line stays at the height 1. Dots at p = 0.5, 1, "
        "and so on up to 4 lie on the solid curve.")
 
 
