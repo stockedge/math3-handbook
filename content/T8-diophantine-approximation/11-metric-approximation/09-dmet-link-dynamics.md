@@ -12,7 +12,7 @@ N16 goes this way. The Gauss map has an invariant measure and is ergodic (N16, @
 
 The digits need a regular $\psi$: they do not say if a denominator $q_k$ lies in a given set. The sets $A_q$ of this chapter allow every $\psi$.
 
-For systems of forms the orbits lie in the space of lattices. Chapter 1 shows that $A$ is badly approximable exactly if the orbit of its lattice is bounded (@thm:dgeo-dani). In this language @thm:dmet-groshev says how far almost every orbit goes to infinity, @thm:dmet-winning-dimension says that the bounded orbits have full dimension, and Littlewood's conjecture says that certain orbits of the group of diagonal matrices are not bounded. The volume X8 Homogeneous Dynamics will treat these flows.
+For systems of forms the orbits lie in the space of lattices. Chapter 1 shows that $A$ is badly approximable exactly if the orbit of its lattice is bounded (@thm:dgeo-dani). In this language @thm:dmet-groshev says how far almost every orbit goes to infinity. @thm:dmet-winning-dimension says that the bounded orbits have full dimension, and Littlewood's conjecture says that certain orbits of the group of diagonal matrices are not bounded. The volume X8 Homogeneous Dynamics will treat these flows.
 
 ::: check chk:dmet-link-dynamics
 1. Let $\psi(q) = \frac1{q\log q}$. Which size of $a_{k+1}$ gives $\lvert\xi - \frac{p_k}{q_k}\rvert < \frac{\psi(q_k)}{q_k}$ for sure?

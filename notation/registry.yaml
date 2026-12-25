@@ -16008,9 +16008,6 @@ symbols:
     concept: maximum-codegree
     volume: D7
   # T8 Diophantine Approximation, Chapter 11
-  - latex: 'A_q'
-    meaning: 'the set of the \xi in [0, 1) at a distance less than \psi(q)/q from a reduced fraction with the denominator q'
-    volume: T8
   - latex: '\mathrm{Bad}'
     meaning: 'the set of the badly approximable real numbers'
     concept: schmidt-game

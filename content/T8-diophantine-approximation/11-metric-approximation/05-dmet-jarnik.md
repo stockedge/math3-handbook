@@ -77,7 +77,7 @@ So the proof of @thm:dmet-jarnik-besicovitch is complete. It gives more than the
 The two theorems on $W(\psi)$, on its measure and on its dimension, look different. Beresnevich and Velani found that the first gives the second [@beresnevichvelani2006]. For $s > 0$ let $\mathcal{H}^s$ be the $s$-dimensional Hausdorff measure (N6, @def:haus-measure).
 
 ::: theorem thm:dmet-mass-transference (Beresnevich and Velani, stated) {lean="none: the proof is not in Mathlib"}
-Let $x_i$ be points of $[0, 1]$, let $r_i > 0$ tend to $0$, and let $0 < s < 1$. If almost every point of $[0, 1]$ lies in infinitely many of the intervals of radius $r_i^s$ round $x_i$, then the set of the points of $[0, 1]$ that lie in infinitely many of the intervals of radius $r_i$ round $x_i$ has the measure $\mathcal{H}^s = \infty$.
+Let $x_i$ be points of $[0, 1]$, let $r_i > 0$ tend to $0$, and let $0 < s < 1$. Suppose that almost every point of $[0, 1]$ lies in infinitely many of the intervals of radius $r_i^s$ round $x_i$. Let $L$ be the set of the points of $[0, 1]$ that lie in infinitely many of the intervals of radius $r_i$ round $x_i$. Then $\mathcal{H}^s(L) = \infty$.
 :::
 
 This is the **mass transference principle** on the line. With $r = q^{-\tau}$ and $s = \frac2\tau$ the longer intervals have the radius $q^{-2}$, and Dirichlet's theorem fills the hypothesis. So $\mathcal{H}^{2/\tau}(W(\tau)) = \infty$ for $\tau > 2$, and the lower half of @thm:dmet-jarnik-besicovitch follows in one line. We do not use this.

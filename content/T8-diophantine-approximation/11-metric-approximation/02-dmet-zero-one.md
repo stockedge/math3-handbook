@@ -19,7 +19,7 @@ Let $q \geq 1$, and let $I$ be an interval of length $L$. The number of the inte
 :::
 
 ::: proof
-Let $\omega$ be the number of the prime divisors of $q$. The number of the integers in $I$ prime to $q$ is the sum, over the squarefree divisors $d$ of $q$, of $\pm1$ times the number of the multiples of $d$ in $I$, with the sign $+$ if $d$ has an even number of prime factors. The number of the multiples differs from $\frac Ld$ by at most $1$. The sum of the $\pm\frac Ld$ is $L\frac{\varphi(q)}q$ (T1, @prop:arf-phi-mobius). So the error is at most $2^\omega$. Finally
+Let $\omega$ be the number of the prime divisors of $q$. For each squarefree divisor $d$ of $q$ take $\pm1$ times the number of the multiples of $d$ in $I$, with the sign $+$ if $d$ has an even number of prime factors. The sum of these is the number of the integers in $I$ prime to $q$. The number of the multiples differs from $\frac Ld$ by at most $1$. The sum of the $\pm\frac Ld$ is $L\frac{\varphi(q)}q$ (T1, @prop:arf-phi-mobius). So the error is at most $2^\omega$. Finally
 $$ \frac{4^\omega}{\sqrt q} \leq \prod_{p \mid q}\frac4{\sqrt p} \leq \prod_{p \leq 13}\frac4{\sqrt p} = 23.63\ldots < 25 , $$ {#eq:dmet-omega}
 since the factor is less than $1$ for $p > 16$. So $2^\omega \leq 5q^{1/4}$. As $1 - \frac1p \geq \frac12$ for each prime $p$, also $\varphi(q) \geq q2^{-\omega} \geq \frac15q^{3/4}$.
 :::
