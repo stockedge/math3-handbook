@@ -19,10 +19,8 @@ ALT = ("The dimension of W(tau) over tau from 1 to 8. The curve is 1 up to tau =
 @figure("t8-dmet-dimension", size=(4.0, 2.2), aspect="auto", alt=ALT)
 def plot(c):
     c.view(0.4, 8.9, -0.2, 1.32)
-    c.axes(1, 8, 0, 1.1, xlabel="", ylabel="", xticks=[2, 4, 6, 8], yticks=[0.5, 1], yticklabels=[r"\frac12", "1"],
+    c.axes(1, 8.4, 0, 1.1, xlabel=r"\tau", ylabel="", xticks=[2, 4, 6, 8], yticks=[0.5, 1], yticklabels=[r"\frac12", "1"],
            origin=(1, 0), over=0.08, zero="")
-    c.arrow((8, 0), (8.5, 0), color="ink", width=0.5)
-    c.label((8.5, 0), r"\tau", pos="right")
     c.segment((1, 0.5), (4, 0.5), color="muted", width=0.4, dash="dashed")
     c.segment((4, 0), (4, 0.5), color="muted", width=0.4, dash="dashed")
     c.segment((2, 0), (2, 1), color="muted", width=0.4, dash="dotted")
