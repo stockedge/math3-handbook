@@ -173,11 +173,11 @@ func TestGame(t *testing.T) {
 			}
 		}
 	}
-	last, n := Play(Ball{big.NewRat(3, 5), big.NewRat(1, 64)}, 5, func(a Ball) Ball { return Toward(Simplest(a))(a) })
+	half := big.NewRat(1, 2)
+	last, n := Play(Ball{half, big.NewRat(1, 64)}, 5, Toward(half))
 	t.Log(n, last.C.FloatString(12), CommonQuotients(last))
-	for _, z := range starts {
-		last, n := Play(Ball{z, big.NewRat(1, 64)}, 5, Toward(z))
-		t.Log(n, last.C.FloatString(12), CommonQuotients(last))
+	if a := CommonQuotients(last); slices.Max(a[1:]) != 47 {
+		t.Errorf("game for 1/2: partial quotients %v", a)
 	}
 }
 

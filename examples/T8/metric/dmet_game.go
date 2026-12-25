@@ -5,8 +5,6 @@ import "math/big"
 // Ball is the closed interval with center C and radius R.
 type Ball struct{ C, R *big.Rat }
 
-// region game
-
 // Away is the move of Alice: she puts her ball inside b as far away from z as
 // the rules allow.
 func Away(b Ball, z, alpha *big.Rat) Ball {
@@ -31,6 +29,8 @@ func Danger(b Ball, from, to int64, c *big.Rat) (z []*big.Rat) {
 	}
 	return z
 }
+
+// region game
 
 // Play lets Alice play for alpha = beta = 1/2 with c = 1/512. The first ball
 // has the radius 1/64. A stage has two rounds and divides the radius by 16. In
