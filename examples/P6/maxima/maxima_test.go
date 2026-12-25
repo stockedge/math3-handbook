@@ -16,7 +16,8 @@ func near(t *testing.T, what string, got, want, tol float64) {
 const (
 	pathSeed  = 2026 // the path of Sections 2.1 and 3.1, and of fig:bdg-sgn-integral
 	sgnSeed   = 41   // ex:bdg-sgn-sample and fig:bdg-histogram
-	supSeed   = 46   // ex:bdg-sup-values
+	supSeed   = 46   // ex:bdg-sup-values, on [0, 1]
+	sup4Seed  = 45   // ex:bdg-sup-values, on [0, 4]
 	exitSeed  = 47   // ex:bdg-exit-time and fig:bdg-exit-laplace
 	halfSeed  = 44   // ex:bdg-cauchy-half and fig:bdg-cauchy
 	gridSeed  = 48   // exr:bdg-grid-bias
@@ -55,10 +56,10 @@ func TestSgnSample(t *testing.T) {
 }
 
 func TestSup(t *testing.T) {
-	_, _, sup1, abs1 := SupSample(NewSource(supSeed), 20000, 100, 1)
+	_, _, sup1, abs1 := SupSample(NewSource(supSeed), 100000, 100, 1)
 	m1, se1 := MeanSE(sup1)
 	a1, sa1 := MeanSE(abs1)
-	_, _, sup4, _ := SupSample(NewSource(supSeed+1), 20000, 100, 4)
+	_, _, sup4, _ := SupSample(NewSource(sup4Seed), 100000, 100, 4)
 	m4, se4 := MeanSE(sup4)
 	t.Logf("E sup B on [0,1] = %.4f (se %.4f), want %.4f", m1, se1, sqrtTwoPi)
 	t.Logf("E sup |B| on [0,1] = %.4f (se %.4f), want %.4f", a1, sa1, math.Sqrt(math.Pi/2))
@@ -69,12 +70,17 @@ func TestSup(t *testing.T) {
 }
 
 func TestGridBias(t *testing.T) {
-	want := math.Sqrt(math.Pi / 2)
 	for i, n := range []int{100, 1000, 10000} {
-		_, g, _, _ := SupSample(NewSource(gridSeed+uint64(i)), 4000, n, 1)
-		m, se := MeanSE(g)
-		t.Logf("n = %d: grid mean %.4f (se %.4f), bias %.4f, 0.5826/sqrt(n) = %.4f", n, m, se, want-m, 0.5826/math.Sqrt(float64(n)))
-		near(t, "grid bias", want-m, 0.5826/math.Sqrt(float64(n)), 3*se+0.01)
+		_, g, _, a := SupSample(NewSource(gridSeed+uint64(i)), 4000, n, 1)
+		mg, seg := MeanSE(g)
+		d := make([]float64, len(g))
+		for j := range d {
+			d[j] = a[j] - g[j]
+		}
+		m, se := MeanSE(d)
+		c := 0.5826 / math.Sqrt(float64(n))
+		t.Logf("n = %d: grid mean %.4f (se %.4f), bias %.4f (se %.4f), 0.5826/sqrt(n) = %.4f", n, mg, seg, m, se, c)
+		near(t, "grid bias", m, c, 3*se+0.1*c)
 	}
 }
 
